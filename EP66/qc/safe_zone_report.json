@@ -1,0 +1,18 @@
+{
+ "safe_zone": {
+  "x0": 220,
+  "x1": 860,
+  "y0": 350,
+  "y1": 1430
+ },
+ "tolerance_px": 6,
+ "samples": 942,
+ "step_s": 0.25,
+ "essential_checks": 3235,
+ "violations": [],
+ "overflow": {},
+ "early_reveal_events": [],
+ "reveal_time": 167.52666666666667,
+ "page_errors": [],
+ "first_frame_text": "เตรียมสอบนายสิบตำรวจ | วิชาคอมพิวเตอร์และเทคโนโลยี | MIS · TPS · DSS · EIS | MIS"
+}

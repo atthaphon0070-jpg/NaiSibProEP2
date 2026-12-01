@@ -1,0 +1,19 @@
+NaiSibPro EP.66 — narration measurements (ffprobe + decoded sample count, 48 kHz)
+Source: ZIP '______ep66.zip' (files named *.mp3.mp3); copied byte-identical to audio/*.mp3 (md5 below).
+
+file                 duration_s    start_s    codec md5
+01_hook.mp3              22.674      0.000 mp3,44100,1 11c080d1d1b080c6ba751ae48311e780
+02_story.mp3             30.511     22.674 mp3,44100,1 74f2c1bb646ab468a5db26161c2b09c2
+03_knowledge.mp3         37.642     53.185 mp3,44100,1 0f8472ed3de04df3456e27f7b1a0663c
+04_explanation.mp3       36.833     90.828 mp3,44100,1 69671376dfecee2a24542215bffd8bb9
+05_quiz.mp3              33.802    127.660 mp3,44100,1 45c2c6310578c95d07a1293553c8b4b6
+06_answer.mp3            42.998    166.467 mp3,44100,1 32e951892d55e2038f8d8857daafe340
+07_promotion.mp3         24.189    209.464 mp3,44100,1 dd01e561a79186086db210813a71d1d9
+[countdown silence]       5.000    161.467        - frames 4844-4993 (150 frames @30fps)
+
+Narration total: 228.650 s
+Narration + countdown + frame pad: 233.654 s
+End-card hold (tail): 1.8 s -> timeline end 235.454 s
+Target <180 s: NOT met. The supplied narration alone is 228.6 s; audio preserved unedited as instructed.
+
+All 7 files decode without error; mono 44.1 kHz MP3; no speed change, trimming or re-voicing.

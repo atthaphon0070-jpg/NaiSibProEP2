@@ -1,0 +1,99 @@
+{
+ "episode": "EP.66",
+ "topic": "MIS vs TPS vs DSS vs EIS",
+ "correct_answer": "ข. MIS",
+ "checks": [
+  {
+   "id": 1,
+   "item": "TPS correctly identified",
+   "evidence": "TPS = ระบบประมวลผลรายการ; records/processes routine daily transactions (record-entry animation)",
+   "pass": true
+  },
+  {
+   "id": 2,
+   "item": "MIS correctly identified",
+   "evidence": "MIS = ระบบสารสนเทศเพื่อการจัดการ; turns existing operational data into routine management reports",
+   "pass": true
+  },
+  {
+   "id": 3,
+   "item": "DSS correctly identified",
+   "evidence": "DSS = ระบบสนับสนุนการตัดสินใจ; analyses data and compares alternatives (Plan A vs Plan B)",
+   "pass": true
+  },
+  {
+   "id": 4,
+   "item": "EIS correctly identified",
+   "evidence": "EIS = ระบบสารสนเทศสำหรับผู้บริหารระดับสูง; high-level strategic overview dashboard",
+   "pass": true
+  },
+  {
+   "id": 5,
+   "item": "English full forms spelled correctly",
+   "evidence": "Transaction Processing System / Management Information System / Decision Support System / Executive Information System",
+   "pass": true
+  },
+  {
+   "id": 6,
+   "item": "Police-station example uses fictional data",
+   "evidence": "Generic unnamed station; record types only (no names, IDs, case details); charts labelled ข้อมูลสมมติ; story note สถานการณ์สมมติเพื่อการเรียนรู้",
+   "pass": true
+  },
+  {
+   "id": 7,
+   "item": "Scenario is routine monthly management reporting",
+   "evidence": "Quiz parts: existing daily records → monthly case-count report → ติดตามและบริหารงานตามปกติ; station overview tagged ภาพรวมงานประจำ ระดับสถานี",
+   "pass": true
+  },
+  {
+   "id": 8,
+   "item": "Correct answer is ข. MIS",
+   "evidence": "QuizBoard CORRECT = 1 (ข); reveal on 'ข้อ ขอ ไข่' after countdown",
+   "pass": true
+  },
+  {
+   "id": 9,
+   "item": "TPS not confused with MIS",
+   "evidence": "Separate cards; trap 'ข้อมูลรายวัน → TPS?' answered by 'โจทย์ต้องการ สรุป ไม่ใช่แค่ บันทึก'",
+   "pass": true
+  },
+  {
+   "id": 10,
+   "item": "DSS not reduced to data entry",
+   "evidence": "DSS shown only as analysis/comparison of alternatives",
+   "pass": true
+  },
+  {
+   "id": 11,
+   "item": "EIS linked to senior executives",
+   "evidence": "EIS labels say ผู้บริหารระดับสูง / ภาพรวมผู้บริหาร",
+   "pass": true
+  },
+  {
+   "id": 12,
+   "item": "Not claimed mutually exclusive in real systems",
+   "evidence": "Summary note: * แบ่งตามหน้าที่หลัก ระบบจริงอาจรวมหลายความสามารถไว้ด้วยกัน",
+   "pass": true
+  },
+  {
+   "id": 13,
+   "item": "'ผู้บริหาร' does not always imply EIS",
+   "evidence": "Trap rule on screen: ผู้บริหาร ≠ ต้องตอบ EIS เสมอ + 'โจทย์นี้คือ หัวหน้างานระดับสถานี'",
+   "pass": true
+  },
+  {
+   "id": 14,
+   "item": "Four answer choices match approved quiz",
+   "evidence": "ก. TPS / ข. MIS / ค. DSS / ง. EIS",
+   "pass": true
+  },
+  {
+   "id": 15,
+   "item": "No correct-answer indicator before countdown completion",
+   "evidence": "DOM probe every 0.25 s before reveal: no green fill / check visible on any option",
+   "pass": true
+  }
+ ],
+ "note": "Checks 1–14 verify the on-screen text in the source. Spoken wording was not machine-transcribed (no ASR available); visuals follow the script lines quoted in the brief.",
+ "all_pass": true
+}

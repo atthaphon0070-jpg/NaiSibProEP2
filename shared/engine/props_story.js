@@ -69,6 +69,11 @@
     // F — sender (EP05): woman ~25, shoulder-length dark-brown bob with bangs and a pink clip, pink blouse with bow, lavender A-line skirt, white sneakers
     F: { skin: '#F7D5BF', skinD: '#E8B79A', hair: '#3B2A2C', shirt: '#F7B9D1', shirtD: '#EE97B9', collar: '#FFF1F7', pants: '#F7D5BF', pantsD: '#E8B79A', shoe: '#FFFFFF', sole: '#F5A9C7', sleeves: 'short', style: 'bob', hairBack: true, lashes: true, skirt: '#C7B7EE', skirtD: '#A996DD', bow: '#EE7FAA', clip: '#FF8FB8' },
     // R — receiver (EP05): man ~30, tousled black hair, mint T-shirt with a round print, denim trousers, grey sneakers, light stubble
+    // EP66 police looks (match the NaiSibPro mascot uniform: taupe-brown shirt, peaked cap with maroon band)
+    // P — station officer: short sleeves, one shoulder pip, badge + name tag
+    P: { skin: '#F2CBAE', skinD: '#DDA886', hair: '#1E1E26', shirt: '#A48C76', shirtD: '#86705B', collar: '#B39B84', pants: '#8F7863', pantsD: '#77624F', shoe: '#24242B', sole: '#3A3A44', sleeves: 'short', style: 'police', belt: '#2E2A2A', uniform: 1 },
+    // S — station supervisor: long sleeves, three shoulder pips, ribbon bar, glasses, mustache
+    S: { skin: '#E8BC98', skinD: '#CC9A76', hair: '#141418', shirt: '#9C846E', shirtD: '#7F6A56', collar: '#AE957E', pants: '#8A735E', pantsD: '#725E4B', shoe: '#1E1E24', sole: '#34343C', sleeves: 'long', style: 'police', belt: '#2E2A2A', uniform: 2, mustache: true, glasses: true },
     R: { skin: '#E3B48F', skinD: '#C99673', hair: '#17171D', shirt: '#9FDCC0', shirtD: '#6FC09B', collar: '#9FDCC0', pants: '#5873A6', pantsD: '#435C8C', shoe: '#E9ECF2', sole: '#AEB6C6', sleeves: 'short', style: 'messy', tee: true, print: '#FFFFFF', stubble: true },
   };
   const HAIR = {
@@ -89,6 +94,14 @@
              <rect x="-90" y="-112" width="12" height="36" rx="6" fill="${c.hair}"/><rect x="78" y="-112" width="12" height="36" rx="6" fill="${c.hair}"/>
              <path d="M-36 -170 Q0 -188 40 -176" stroke="rgba(255,255,255,.16)" stroke-width="7" fill="none" stroke-linecap="round"/>`,
   };
+  // EP66: police peaked cap (brown crown, maroon band, black visor, gold emblem) with short sideburns
+  HAIR.police = c => `<rect x="-88" y="-124" width="12" height="40" rx="6" fill="${c.hair}"/><rect x="76" y="-124" width="12" height="40" rx="6" fill="${c.hair}"/>
+             <path d="M-86 -150 L-90 -180 C-120 -196 -108 -230 0 -236 C108 -230 120 -196 90 -180 L86 -150Z" fill="#7E6A57"/>
+             <path d="M-70 -206 C-40 -226 40 -228 80 -208" stroke="rgba(255,255,255,.18)" stroke-width="9" fill="none" stroke-linecap="round"/>
+             <path d="M-88 -180 Q0 -192 88 -180 L86 -152 Q0 -162 -86 -152Z" fill="#7A2E3E"/>
+             <path d="M-84 -154 Q0 -164 84 -154 Q90 -140 74 -134 Q0 -116 -74 -134 Q-90 -140 -84 -154Z" fill="#1F1F26"/>
+             <path d="M-56 -142 Q0 -150 56 -142" stroke="rgba(255,255,255,.22)" stroke-width="4" fill="none" stroke-linecap="round"/>
+             <g transform="translate(0 -194)"><path d="M0 -20 L15 -10 L13 10 L0 19 L-13 10 L-15 -10Z" fill="#E3C072" stroke="#B48E3E" stroke-width="3"/><circle r="6" fill="#B48E3E"/></g>`;
   // hair drawn behind the head (long styles)
   const HAIRBACK = {
     bob: c => `<path d="M-96 -112 C-108 -206 108 -206 96 -112 C100 -60 106 -14 96 14 Q76 30 52 10 L-52 10 Q-76 30 -96 14 C-106 -14 -100 -60 -96 -112Z" fill="${c.hair}"/>`,
@@ -145,6 +158,13 @@
           ${c.skirt ? `<path d="M-70 -20 L-92 92 Q0 108 92 92 L70 -20 Q0 -10 -70 -20Z" fill="${c.skirt}"/><path d="M40 -16 L58 96 L82 93 L66 -18Z" fill="${c.skirtD}" opacity=".6"/><path d="M-30 -14 L-40 100 M10 -12 L12 104" stroke="${c.skirtD}" stroke-width="3" opacity=".5"/>` : ''}
           ${c.bow ? `<g transform="translate(0 -160)"><path d="M0 0 L-26 -14 Q-32 0 -26 14Z M0 0 L26 -14 Q32 0 26 14Z" fill="${c.bow}"/><circle r="7" fill="${c.bow}"/><circle r="3" cx="-2" cy="-2" fill="#fff" opacity=".6"/></g>` : ''}
           ${c.print ? `<circle cx="0" cy="-96" r="30" fill="${c.print}" opacity=".7"/><path d="M0 -118 L6 -103 L22 -102 L10 -92 L14 -76 L0 -85 L-14 -76 L-10 -92 L-22 -102 L-6 -103Z" fill="${c.shirtD}"/>` : ''}
+          ${c.uniform ? `<path d="M0 -150 L0 -16" stroke="${c.shirtD}" stroke-width="3"/>${[-128, -96, -64, -32].map(y => `<circle cx="0" cy="${y}" r="4.5" fill="#D9B86C"/>`).join('')}
+            <rect x="-58" y="-132" width="40" height="36" rx="6" fill="${c.shirtD}" opacity=".35"/><path d="M-60 -134 h44 v12 q-22 8 -44 0z" fill="${c.shirtD}"/>
+            <rect x="18" y="-132" width="40" height="36" rx="6" fill="${c.shirtD}" opacity=".35"/><path d="M16 -134 h44 v12 q-22 8 -44 0z" fill="${c.shirtD}"/>
+            <g transform="translate(38 -152)"><path d="M0 -14 L12 -8 L11 6 L0 14 L-11 6 L-12 -8Z" fill="#E3C072" stroke="#B48E3E" stroke-width="2.5"/><circle r="4" fill="#B48E3E"/></g>
+            <rect x="-56" y="-92" width="38" height="11" rx="3" fill="#2B2D38"/><rect x="-52" y="-89" width="22" height="5" rx="2" fill="#fff" opacity=".8"/>
+            ${c.uniform > 1 ? `<g transform="translate(-38 -150)">${['#C0504D', '#F2C14E', '#4F81BD', '#9BBB59'].map((k, i) => `<rect x="${-20 + (i % 2) * 20}" y="${-8 + Math.floor(i / 2) * 9}" width="19" height="8" fill="${k}"/>`).join('')}</g>` : ''}
+            ${[-1, 1].map(sd => `<g transform="translate(${sd * 60} -168) rotate(${sd * 8})"><rect x="-24" y="-9" width="48" height="18" rx="5" fill="#5E4C3C"/>${[...Array(c.uniform > 1 ? 3 : 1)].map((_, i, a) => `<circle cx="${(i - (a.length - 1) / 2) * 13}" cy="0" r="4.5" fill="#E3C072"/>`).join('')}</g>`).join('')}` : ''}
           ${arm(1)}
           <rect x="-17" y="-186" width="34" height="26" rx="10" fill="${c.skinD}"/>
           <g class="head" transform="translate(0 -172)">
@@ -162,6 +182,7 @@
               <path class="brR" d="M16 -120 Q30 -126 44 -118" stroke="${c.hair}" stroke-width="${kind === 'B' ? 8 : 6}" fill="none" stroke-linecap="round"/>
               <path d="M-4 -76 Q0 -70 4 -76" stroke="${c.skinD}" stroke-width="4" fill="none" stroke-linecap="round"/>
               ${c.mustache ? `<path d="M-20 -64 Q-10 -70 0 -66 Q10 -70 20 -64 Q10 -60 0 -62 Q-10 -60 -20 -64Z" fill="${c.hair}"/>` : ''}
+              ${c.glasses ? `<g fill="none" stroke="#3B3440" stroke-width="5"><circle cx="-30" cy="-92" r="22"/><circle cx="30" cy="-92" r="22"/><path d="M-8 -94 Q0 -100 8 -94"/></g>` : ''}
               <g class="mouth">${Object.entries(MOUTHS).map(([k, v]) => `<g data-m="${k}" style="display:none">${v}</g>`).join('')}</g>
             </g>
             ${HAIR[c.style](c)}
