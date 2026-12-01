@@ -23,8 +23,14 @@ subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', OUT, '-vf', f"select='{sel}
 # early-reveal pixel scan: every 5th frame of quiz + countdown, until the reveal frame
 cd0, cd1 = tl['cd'][0], tl['cd'][0] + tl['cd'][1]; REV = sfx['marks']['reveal']
 qf0, revf = round(tl['quiz'][0] * FPS), round(REV * FPS)
-early = [(n, green_px(frame(n))) for n in range(qf0, revf, 5)]
-after = [(n, green_px(frame(n))) for n in (revf + 6, revf + 15, revf + 30)]
+def frames(ns, w=270, h=480):   # one decode pass for many frames
+    sel = '+'.join(f'eq(n\\,{n})' for n in ns)
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', OUT, '-vf', f"select='{sel}',scale={w}:{h}", '-vsync', '0', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True).stdout
+    return np.frombuffer(raw, np.uint8).reshape(-1, h, w, 3).astype(int)
+ens = list(range(qf0, revf, 3)); ans_ = [revf + 6, revf + 15, revf + 30]
+fr = frames(ens + ans_)
+early = [(n, green_px(f)) for n, f in zip(ens, fr[:len(ens)])]
+after = [(n, green_px(f)) for n, f in zip(ans_, fr[len(ens):])]
 # countdown audio silence (narration track already proven zero; check the final mix for speech-band energy)
 raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', OUT, '-ss', str(cd0), '-t', '5', '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True).stdout
 x = np.frombuffer(raw, np.float32)

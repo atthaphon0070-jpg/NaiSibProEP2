@@ -4,6 +4,7 @@
   "output": "output/NaiSibPro_EP66_MIS_vs_TPS_DSS_EIS.mp4",
   "build_dir": "renders",
   "fps": 30,
+  "crf": 20,
   "segments": [
     { "key": "hook",  "file": "audio/01_hook.mp3" },
     { "key": "story", "file": "audio/02_story.mp3" },

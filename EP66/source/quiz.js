@@ -104,7 +104,7 @@
       const uc = t - cd.a;
       const on = uc >= 0 && uc < 5;
       const cl = life(uc, -.25, 5, { from: .4, dy: 30, d: .3, out: .25 });
-      tf(cdw, { ...cl, s: cl.s * (on ? 1 + .05 * Math.max(0, 1 - (uc % 1) / .25) : 1) });
+      tf(cdw, { ...cl, o: on ? 1 : 0, s: (on ? lerp(.85, 1, E.back(P(uc, 0, .3))) : 1) * (on ? 1 + .05 * Math.max(0, 1 - (uc % 1) / .25) : 1) });   // visible exactly frames cd.a … cd.b-1
       if (uc > -.3 && uc < 5.4) {
         const n = Math.min(5, Math.max(1, 5 - Math.floor(clamp(uc, 0, 4.999))));
         cdn.textContent = n;

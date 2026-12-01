@@ -1,0 +1,61 @@
+{
+ "file": "./output/NaiSibPro_EP66_MIS_vs_TPS_DSS_EIS.mp4",
+ "size_bytes": 61361246,
+ "container": "mov,mp4,m4a,3gp,3g2,mj2",
+ "duration_s": 235.453,
+ "video": {
+  "codec": "h264",
+  "profile": "High",
+  "pix_fmt": "yuv420p",
+  "width": 1080,
+  "height": 1920,
+  "r_frame_rate": "30/1",
+  "avg_frame_rate": "30/1",
+  "frames_decoded": 7063,
+  "expected_frames": 7064
+ },
+ "audio": {
+  "codec": "aac",
+  "sample_rate": "48000",
+  "channels": 2,
+  "duration_s": 235.453
+ },
+ "full_decode_errors": "",
+ "countdown": {
+  "start_s": 161.46666666666667,
+  "end_s": 166.46666666666667,
+  "start_frame": 4844.0,
+  "end_frame_exclusive": 4994.0,
+  "frames": 150,
+  "final_mix_peak_during_countdown": 0.4693491458892822,
+  "final_mix_rms_during_countdown": 0.024941641837358475,
+  "tick_sfx_times": [
+   161.4867,
+   162.4867,
+   163.4867,
+   164.4867,
+   165.4867
+  ]
+ },
+ "answer_audio_start_s": 166.46666666666667,
+ "reveal_time_s": 167.52666666666667,
+ "reveal_frame": 5026,
+ "early_reveal_scan": {
+  "frames_scanned": 399,
+  "max_green_pixels_before_reveal": 2,
+  "green_pixels_after_reveal": [
+   [
+    5032,
+    4775
+   ],
+   [
+    5041,
+    4647
+   ],
+   [
+    5056,
+    4245
+   ]
+  ]
+ }
+}

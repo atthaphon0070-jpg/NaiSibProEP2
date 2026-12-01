@@ -1,0 +1,118 @@
+{
+ "fps": 30,
+ "countdown_start_s": 161.46666666666667,
+ "countdown_end_s": 166.46666666666667,
+ "duration_s": 5.0,
+ "start_frame": 4844,
+ "last_frame": 4993,
+ "frame_count": 150,
+ "numerals": {
+  "5": [
+   4844,
+   4873
+  ],
+  "4": [
+   4874,
+   4903
+  ],
+  "3": [
+   4904,
+   4933
+  ],
+  "2": [
+   4934,
+   4963
+  ],
+  "1": [
+   4964,
+   4993
+  ]
+ },
+ "starts_after_audio_05": {
+  "quiz_audio_end_s": 161.46289583333333,
+  "pad_to_frame_boundary_s": 0.0038
+ },
+ "narration_during_countdown": "none (narration track max |sample| = 0.0 over the whole window)",
+ "final_mix_during_countdown": {
+  "peak": 0.4693491458892822,
+  "rms": 0.024941641837358475,
+  "content": "5 tick SFX + quiet music bed only"
+ },
+ "tick_times_s": [
+  161.4867,
+  162.4867,
+  163.4867,
+  164.4867,
+  165.4867
+ ],
+ "audio_06_starts_s": 166.46666666666667,
+ "audio_06_starts_at_countdown_end": true,
+ "correct_answer_reveal_s": 167.52666666666667,
+ "reveal_frame": 5026,
+ "reveal_after_countdown": true,
+ "early_reveal_pixel_scan": {
+  "frames_scanned": 399,
+  "max_green_pixels_before_reveal": 2,
+  "green_pixels_after_reveal": [
+   [
+    5032,
+    4842
+   ],
+   [
+    5041,
+    4627
+   ],
+   [
+    5056,
+    4248
+   ]
+  ]
+ },
+ "early_reveal_dom_scan_events": 0,
+ "options_visible_during_countdown": true,
+ "extra_countdowns": 0,
+ "pass": true,
+ "per_frame_numerals_rendered": {
+  "1": {
+   "count": 30,
+   "first": 4964,
+   "last": 4993
+  },
+  "2": {
+   "count": 30,
+   "first": 4934,
+   "last": 4963
+  },
+  "3": {
+   "count": 30,
+   "first": 4904,
+   "last": 4933
+  },
+  "4": {
+   "count": 30,
+   "first": 4874,
+   "last": 4903
+  },
+  "5": {
+   "count": 30,
+   "first": 4844,
+   "last": 4873
+  }
+ },
+ "ring_hidden_frames_checked": [
+  4842,
+  4843,
+  4994,
+  4995
+ ],
+ "exported_video_spot_check": {
+  "4843": "no ring",
+  "4844": "5",
+  "4873": "5",
+  "4874": "4",
+  "4993": "1",
+  "4994": "no ring",
+  "5026": "reveal begins",
+  "5032": "ข. MIS green + check"
+ }
+}

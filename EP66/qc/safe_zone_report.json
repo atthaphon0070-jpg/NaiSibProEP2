@@ -14,5 +14,65 @@
  "early_reveal_events": [],
  "reveal_time": 167.52666666666667,
  "page_errors": [],
- "first_frame_text": "เตรียมสอบนายสิบตำรวจ | วิชาคอมพิวเตอร์และเทคโนโลยี | MIS · TPS · DSS · EIS | MIS"
+ "first_frame_text": "เตรียมสอบนายสิบตำรวจ | วิชาคอมพิวเตอร์และเทคโนโลยี | MIS · TPS · DSS · EIS | MIS",
+ "mobile_viewports": [
+  {
+   "viewport": "375x812",
+   "fill_scale": 0.4229,
+   "visible_x_range_in_1080": [
+    97,
+    983
+   ],
+   "visible_y_range": [
+    0,
+    1920
+   ],
+   "safe_zone_fully_visible": true,
+   "typical_overlays_in_1080_coords": {
+    "top_bar": "y<≈210",
+    "right_action_rail": "x>≈833",
+    "caption_and_music_bar": "y>≈1500"
+   },
+   "overlap_with_essential_zone": "none"
+  },
+  {
+   "viewport": "390x844",
+   "fill_scale": 0.4396,
+   "visible_x_range_in_1080": [
+    96,
+    984
+   ],
+   "visible_y_range": [
+    0,
+    1920
+   ],
+   "safe_zone_fully_visible": true,
+   "typical_overlays_in_1080_coords": {
+    "top_bar": "y<≈210",
+    "right_action_rail": "x>≈834",
+    "caption_and_music_bar": "y>≈1500"
+   },
+   "overlap_with_essential_zone": "none"
+  },
+  {
+   "viewport": "430x932",
+   "fill_scale": 0.4854,
+   "visible_x_range_in_1080": [
+    97,
+    983
+   ],
+   "visible_y_range": [
+    0,
+    1920
+   ],
+   "safe_zone_fully_visible": true,
+   "typical_overlays_in_1080_coords": {
+    "top_bar": "y<≈210",
+    "right_action_rail": "x>≈833",
+    "caption_and_music_bar": "y>≈1500"
+   },
+   "overlap_with_essential_zone": "none"
+  }
+ ],
+ "mobile_note": "Players fill the screen by height and crop the sides (9:16 into ~9:19.5). Even then the 220–860 safe column stays visible. Essential text never goes outside X 220–860 / Y 350–1430, so it stays clear of the top bar, the right-hand like/comment/share rail and the bottom caption/music area. The approximate overlay positions are typical TikTok, Reels and Shorts layouts, not measured on devices."
 }

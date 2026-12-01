@@ -1,6 +1,6 @@
 # NaiSibPro EP.66: MIS vs TPS vs DSS vs EIS
 
-**Final video:** `output/NaiSibPro_EP66_MIS_vs_TPS_DSS_EIS.mp4` (1080×1920, 9:16, 30 fps CFR, H.264 High yuv420p + AAC 48 kHz stereo).
+**Final video:** `output/NaiSibPro_EP66_MIS_vs_TPS_DSS_EIS.mp4` (1080×1920, 9:16, 30 fps CFR, H.264 High yuv420p CRF 20 + AAC 48 kHz stereo, 235.45 s, 61.4 MB, −14.4 LUFS).
 **Correct answer:** ข. MIS
 
 Rebuild with `shared/tools/build_episode.sh EP66` from the repo root (about 35 min on 4 cores). QC tools are in `EP66/tools/`, and the reports are in `EP66/qc/` (start with `QC_REPORT.md`).
