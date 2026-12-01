@@ -1,0 +1,191 @@
+[
+ {
+  "file": "bg_0.png",
+  "max_neighbour_step": 14.0,
+  "p99_step": 2.0,
+  "max_column_mean_step": 0.3020833333333428,
+  "left_mean_rgb": [
+   226,
+   216,
+   240
+  ],
+  "right_mean_rgb": [
+   225,
+   212,
+   238
+  ],
+  "left_minus_right_pinkness": -1.0,
+  "min_rgb": [
+   191,
+   197,
+   222
+  ],
+  "max_rgb": [
+   252,
+   234,
+   252
+  ]
+ },
+ {
+  "file": "bg_120.png",
+  "max_neighbour_step": 13.0,
+  "p99_step": 2.0,
+  "max_column_mean_step": 0.29583333333332007,
+  "left_mean_rgb": [
+   224,
+   216,
+   240
+  ],
+  "right_mean_rgb": [
+   221,
+   211,
+   238
+  ],
+  "left_minus_right_pinkness": 0.7,
+  "min_rgb": [
+   183,
+   197,
+   223
+  ],
+  "max_rgb": [
+   253,
+   233,
+   251
+  ]
+ },
+ {
+  "file": "bg_165.png",
+  "max_neighbour_step": 16.0,
+  "p99_step": 2.0,
+  "max_column_mean_step": 0.2916666666666572,
+  "left_mean_rgb": [
+   228,
+   216,
+   239
+  ],
+  "right_mean_rgb": [
+   224,
+   213,
+   237
+  ],
+  "left_minus_right_pinkness": 1.8,
+  "min_rgb": [
+   191,
+   197,
+   221
+  ],
+  "max_rgb": [
+   252,
+   239,
+   251
+  ]
+ },
+ {
+  "file": "bg_200.png",
+  "max_neighbour_step": 16.0,
+  "p99_step": 2.0,
+  "max_column_mean_step": 0.3479166666666629,
+  "left_mean_rgb": [
+   226,
+   214,
+   239
+  ],
+  "right_mean_rgb": [
+   223,
+   211,
+   238
+  ],
+  "left_minus_right_pinkness": 2.6,
+  "min_rgb": [
+   191,
+   198,
+   226
+  ],
+  "max_rgb": [
+   252,
+   239,
+   250
+  ]
+ },
+ {
+  "file": "bg_234.png",
+  "max_neighbour_step": 15.0,
+  "p99_step": 2.0,
+  "max_column_mean_step": 0.2916666666666856,
+  "left_mean_rgb": [
+   224,
+   216,
+   240
+  ],
+  "right_mean_rgb": [
+   221,
+   210,
+   238
+  ],
+  "left_minus_right_pinkness": 1.4,
+  "min_rgb": [
+   184,
+   197,
+   223
+  ],
+  "max_rgb": [
+   253,
+   236,
+   251
+  ]
+ },
+ {
+  "file": "bg_40.png",
+  "max_neighbour_step": 17.0,
+  "p99_step": 2.0,
+  "max_column_mean_step": 0.3270833333333485,
+  "left_mean_rgb": [
+   226,
+   214,
+   239
+  ],
+  "right_mean_rgb": [
+   224,
+   212,
+   237
+  ],
+  "left_minus_right_pinkness": -0.4,
+  "min_rgb": [
+   191,
+   197,
+   221
+  ],
+  "max_rgb": [
+   253,
+   236,
+   249
+  ]
+ },
+ {
+  "file": "bg_80.png",
+  "max_neighbour_step": 16.0,
+  "p99_step": 2.0,
+  "max_column_mean_step": 0.3270833333333485,
+  "left_mean_rgb": [
+   223,
+   216,
+   240
+  ],
+  "right_mean_rgb": [
+   219,
+   211,
+   238
+  ],
+  "left_minus_right_pinkness": 2.2,
+  "min_rgb": [
+   185,
+   198,
+   224
+  ],
+  "max_rgb": [
+   253,
+   238,
+   251
+  ]
+ }
+]
