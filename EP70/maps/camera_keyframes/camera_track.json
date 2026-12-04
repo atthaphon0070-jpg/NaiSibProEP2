@@ -1,0 +1,166 @@
+[
+ {
+  "t": -1,
+  "state": "WORLD_START"
+ },
+ {
+  "t": 4.4,
+  "state": "WORLD_VIEW"
+ },
+ {
+  "t": 4.7,
+  "state": "WORLD_VIEW"
+ },
+ {
+  "t": 9.3,
+  "state": "ASIA_VIEW"
+ },
+ {
+  "t": 9.6,
+  "state": "ASIA_VIEW"
+ },
+ {
+  "t": 12.5,
+  "state": "SOUTHEAST_ASIA_VIEW"
+ },
+ {
+  "t": 19.9,
+  "state": "SOUTHEAST_ASIA_VIEW"
+ },
+ {
+  "t": 26.929,
+  "state": "SEA_PUSH"
+ },
+ {
+  "t": 28.529,
+  "state": "THAILAND_FOCUS"
+ },
+ {
+  "t": 30.329,
+  "state": "BANGKOK_FOCUS"
+ },
+ {
+  "t": 41.429,
+  "state": "BANGKOK_FOCUS"
+ },
+ {
+  "t": 43.829,
+  "state": "SOUTHEAST_ASIA_VIEW"
+ },
+ {
+  "t": 45.529,
+  "state": "SOUTHEAST_ASIA_VIEW"
+ },
+ {
+  "t": 47.125,
+  "state": "THAILAND_FOCUS"
+ },
+ {
+  "t": 53.225,
+  "state": "THAILAND_FOCUS"
+ },
+ {
+  "t": 55.425,
+  "state": "MALAY_PENINSULA"
+ },
+ {
+  "t": 56.825,
+  "state": "MALAY_PENINSULA"
+ },
+ {
+  "t": 58.625,
+  "state": "MALAYSIA_FOCUS"
+ },
+ {
+  "t": 59.925,
+  "state": "MALAYSIA_FOCUS"
+ },
+ {
+  "t": 62.125,
+  "state": "SINGAPORE_FOCUS"
+ },
+ {
+  "t": 66.125,
+  "state": "SINGAPORE_FOCUS"
+ },
+ {
+  "t": 67.525,
+  "state": "INDONESIA_FOCUS"
+ },
+ {
+  "t": 71.925,
+  "state": "INDONESIA_FOCUS"
+ },
+ {
+  "t": 73.225,
+  "state": "PHILIPPINES_FOCUS"
+ },
+ {
+  "t": 77.725,
+  "state": "PHILIPPINES_FOCUS"
+ },
+ {
+  "t": 79.725,
+  "state": "FIVE_FOUNDERS_VIEW"
+ },
+ {
+  "t": 91.039,
+  "state": "FIVE_FOUNDERS_VIEW"
+ },
+ {
+  "t": 93.839,
+  "state": "BRUNEI_FOCUS"
+ },
+ {
+  "t": 96.739,
+  "state": "BRUNEI_FOCUS"
+ },
+ {
+  "t": 97.939,
+  "state": "VIETNAM_FOCUS"
+ },
+ {
+  "t": 100.139,
+  "state": "VIETNAM_FOCUS"
+ },
+ {
+  "t": 101.239,
+  "state": "MYANMAR_FOCUS"
+ },
+ {
+  "t": 104.339,
+  "state": "MYANMAR_FOCUS"
+ },
+ {
+  "t": 106.139,
+  "state": "SOUTHEAST_ASIA_VIEW"
+ },
+ {
+  "t": 114.639,
+  "state": "SOUTHEAST_ASIA_VIEW"
+ },
+ {
+  "t": 117.27,
+  "state": "QUIZ_VIEW"
+ },
+ {
+  "t": 161.1,
+  "state": "QUIZ_VIEW2"
+ },
+ {
+  "t": 162.8,
+  "state": "QUIZ_VIEW2"
+ },
+ {
+  "t": 164,
+  "state": "FIVE_FOUNDERS_VIEW"
+ },
+ {
+  "t": 197.628,
+  "state": "FIVE_FOUNDERS_VIEW"
+ },
+ {
+  "t": 201.728,
+  "state": "OUTRO_VIEW"
+ }
+]

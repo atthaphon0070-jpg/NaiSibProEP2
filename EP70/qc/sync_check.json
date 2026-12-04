@@ -1,0 +1,854 @@
+[
+ {
+  "seg": "hook",
+  "local": 14.55,
+  "t": 14.55,
+  "label": "บรูไน (preview)",
+  "checks": [
+   {
+    "dt": 0,
+    "id": "BRN",
+    "x": 554,
+    "y": 888,
+    "inFrame": true,
+    "highlight": 0.36,
+    "camState": "SOUTHEAST_ASIA_VIEW",
+    "camSpeed": 0
+   },
+   {
+    "dt": 0.6,
+    "id": "BRN",
+    "x": 554,
+    "y": 888,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "SOUTHEAST_ASIA_VIEW",
+    "camSpeed": 0
+   }
+  ],
+  "pass": true
+ },
+ {
+  "seg": "hook",
+  "local": 15.45,
+  "t": 15.45,
+  "label": "เวียดนาม (preview)",
+  "checks": [
+   {
+    "dt": 0,
+    "id": "VNM",
+    "x": 391,
+    "y": 696,
+    "inFrame": true,
+    "highlight": 0.36,
+    "camState": "SOUTHEAST_ASIA_VIEW",
+    "camSpeed": 0
+   },
+   {
+    "dt": 0.6,
+    "id": "VNM",
+    "x": 391,
+    "y": 696,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "SOUTHEAST_ASIA_VIEW",
+    "camSpeed": 0
+   }
+  ],
+  "pass": true
+ },
+ {
+  "seg": "hook",
+  "local": 16.15,
+  "t": 16.15,
+  "label": "เมียนมา (preview)",
+  "checks": [
+   {
+    "dt": 0,
+    "id": "MMR",
+    "x": 213,
+    "y": 558,
+    "inFrame": true,
+    "highlight": 0.36,
+    "camState": "SOUTHEAST_ASIA_VIEW",
+    "camSpeed": 0
+   },
+   {
+    "dt": 0.6,
+    "id": "MMR",
+    "x": 213,
+    "y": 558,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "SOUTHEAST_ASIA_VIEW",
+    "camSpeed": 0
+   }
+  ],
+  "pass": true
+ },
+ {
+  "seg": "story",
+  "local": 3.9,
+  "t": 28.429,
+  "label": "ณ กรุงเทพมหานคร ประเทศไทย",
+  "checks": [
+   {
+    "dt": 0,
+    "id": "BKK",
+    "x": 481,
+    "y": 792,
+    "inFrame": true,
+    "highlight": null,
+    "camState": "SEA_PUSH",
+    "camSpeed": 44
+   },
+   {
+    "dt": 0,
+    "id": "THA",
+    "x": 509,
+    "y": 660,
+    "inFrame": true,
+    "highlight": 0,
+    "camState": "SEA_PUSH",
+    "camSpeed": 44
+   },
+   {
+    "dt": 0.6,
+    "id": "BKK",
+    "x": 482,
+    "y": 789,
+    "inFrame": true,
+    "highlight": null,
+    "camState": "THAILAND_FOCUS",
+    "camSpeed": 465
+   },
+   {
+    "dt": 0.6,
+    "id": "THA",
+    "x": 512,
+    "y": 649,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "THAILAND_FOCUS",
+    "camSpeed": 465
+   }
+  ],
+  "pass": true
+ },
+ {
+  "seg": "know",
+  "local": 0,
+  "t": 47.125,
+  "label": "เริ่มจากประเทศไทย",
+  "checks": [
+   {
+    "dt": 0,
+    "id": "THA",
+    "x": 510,
+    "y": 660,
+    "inFrame": true,
+    "highlight": 0.18,
+    "camState": "THAILAND_FOCUS",
+    "camSpeed": 0
+   },
+   {
+    "dt": 0.6,
+    "id": "THA",
+    "x": 510,
+    "y": 660,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "THAILAND_FOCUS",
+    "camSpeed": 0
+   }
+  ],
+  "pass": true
+ },
+ {
+  "seg": "know",
+  "local": 8.84,
+  "t": 55.965,
+  "label": "มาเลเซีย",
+  "checks": [
+   {
+    "dt": 0,
+    "id": "MYS",
+    "x": 500,
+    "y": 846,
+    "inFrame": true,
+    "highlight": 0.44,
+    "camState": "MALAY_PENINSULA",
+    "camSpeed": 0
+   },
+   {
+    "dt": 0.6,
+    "id": "MYS",
+    "x": 500,
+    "y": 846,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "MALAY_PENINSULA",
+    "camSpeed": 0
+   }
+  ],
+  "pass": true
+ },
+ {
+  "seg": "know",
+  "local": 11.14,
+  "t": 58.265,
+  "label": "เกาะบอร์เนียว (Malaysia east)",
+  "checks": [
+   {
+    "dt": 0,
+    "id": "MYS",
+    "x": 157,
+    "y": 871,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "MALAY_PENINSULA",
+    "camSpeed": 226
+   },
+   {
+    "dt": 0,
+    "id": "MYS_E",
+    "x": 765,
+    "y": 960,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "MALAY_PENINSULA",
+    "camSpeed": 226
+   },
+   {
+    "dt": 0.6,
+    "id": "MYS",
+    "x": 152,
+    "y": 871,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "MALAYSIA_FOCUS",
+    "camSpeed": 0
+   },
+   {
+    "dt": 0.6,
+    "id": "MYS_E",
+    "x": 749,
+    "y": 960,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "MALAYSIA_FOCUS",
+    "camSpeed": 0
+   }
+  ],
+  "pass": true
+ },
+ {
+  "seg": "know",
+  "local": 15.6,
+  "t": 62.725,
+  "label": "สิงคโปร์",
+  "checks": [
+   {
+    "dt": 0,
+    "id": "SGP",
+    "x": 534,
+    "y": 728,
+    "inFrame": true,
+    "highlight": 0.55,
+    "camState": "SINGAPORE_FOCUS",
+    "camSpeed": 0
+   },
+   {
+    "dt": 0.6,
+    "id": "SGP",
+    "x": 534,
+    "y": 728,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "SINGAPORE_FOCUS",
+    "camSpeed": 0
+   }
+  ],
+  "pass": true
+ },
+ {
+  "seg": "know",
+  "local": 20.32,
+  "t": 67.445,
+  "label": "อินโดนีเซีย",
+  "checks": [
+   {
+    "dt": 0,
+    "id": "IDN",
+    "x": 462,
+    "y": 869,
+    "inFrame": true,
+    "highlight": 0.22,
+    "camState": "SINGAPORE_FOCUS",
+    "camSpeed": 48
+   },
+   {
+    "dt": 0.6,
+    "id": "IDN",
+    "x": 462,
+    "y": 869,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "INDONESIA_FOCUS",
+    "camSpeed": 0
+   }
+  ],
+  "pass": true
+ },
+ {
+  "seg": "know",
+  "local": 26.16,
+  "t": 73.285,
+  "label": "ฟิลิปปินส์",
+  "checks": [
+   {
+    "dt": 0,
+    "id": "PHL",
+    "x": 609,
+    "y": 843,
+    "inFrame": true,
+    "highlight": 0.29,
+    "camState": "PHILIPPINES_FOCUS",
+    "camSpeed": 0
+   },
+   {
+    "dt": 0.6,
+    "id": "PHL",
+    "x": 609,
+    "y": 843,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "PHILIPPINES_FOCUS",
+    "camSpeed": 0
+   }
+  ],
+  "pass": true
+ },
+ {
+  "seg": "know",
+  "local": 34.52,
+  "t": 81.645,
+  "label": "recap ไทย",
+  "checks": [
+   {
+    "dt": 0,
+    "id": "THA",
+    "x": 297,
+    "y": 630,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "FIVE_FOUNDERS_VIEW",
+    "camSpeed": 0
+   },
+   {
+    "dt": 0.6,
+    "id": "THA",
+    "x": 297,
+    "y": 630,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "FIVE_FOUNDERS_VIEW",
+    "camSpeed": 0
+   }
+  ],
+  "pass": true
+ },
+ {
+  "seg": "know",
+  "local": 35.34,
+  "t": 82.465,
+  "label": "recap มาเลเซีย",
+  "checks": [
+   {
+    "dt": 0,
+    "id": "MYS",
+    "x": 302,
+    "y": 828,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "FIVE_FOUNDERS_VIEW",
+    "camSpeed": 0
+   },
+   {
+    "dt": 0.6,
+    "id": "MYS",
+    "x": 302,
+    "y": 828,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "FIVE_FOUNDERS_VIEW",
+    "camSpeed": 0
+   }
+  ],
+  "pass": true
+ },
+ {
+  "seg": "know",
+  "local": 36.16,
+  "t": 83.285,
+  "label": "recap สิงคโปร์",
+  "checks": [
+   {
+    "dt": 0,
+    "id": "SGP",
+    "x": 335,
+    "y": 881,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "FIVE_FOUNDERS_VIEW",
+    "camSpeed": 0
+   },
+   {
+    "dt": 0.6,
+    "id": "SGP",
+    "x": 335,
+    "y": 881,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "FIVE_FOUNDERS_VIEW",
+    "camSpeed": 0
+   }
+  ],
+  "pass": true
+ },
+ {
+  "seg": "know",
+  "local": 37.1,
+  "t": 84.225,
+  "label": "recap อินโดนีเซีย",
+  "checks": [
+   {
+    "dt": 0,
+    "id": "IDN",
+    "x": 522,
+    "y": 920,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "FIVE_FOUNDERS_VIEW",
+    "camSpeed": 0
+   },
+   {
+    "dt": 0.6,
+    "id": "IDN",
+    "x": 522,
+    "y": 920,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "FIVE_FOUNDERS_VIEW",
+    "camSpeed": 0
+   }
+  ],
+  "pass": true
+ },
+ {
+  "seg": "know",
+  "local": 38.36,
+  "t": 85.485,
+  "label": "recap ฟิลิปปินส์",
+  "checks": [
+   {
+    "dt": 0,
+    "id": "PHL",
+    "x": 687,
+    "y": 688,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "FIVE_FOUNDERS_VIEW",
+    "camSpeed": 0
+   },
+   {
+    "dt": 0.6,
+    "id": "PHL",
+    "x": 687,
+    "y": 688,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "FIVE_FOUNDERS_VIEW",
+    "camSpeed": 0
+   }
+  ],
+  "pass": true
+ },
+ {
+  "seg": "expl",
+  "local": 7.9,
+  "t": 94.339,
+  "label": "บรูไน 2527",
+  "checks": [
+   {
+    "dt": 0,
+    "id": "BRN",
+    "x": 532,
+    "y": 872,
+    "inFrame": true,
+    "highlight": 0.55,
+    "camState": "BRUNEI_FOCUS",
+    "camSpeed": 0
+   },
+   {
+    "dt": 0.6,
+    "id": "BRN",
+    "x": 532,
+    "y": 872,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "BRUNEI_FOCUS",
+    "camSpeed": 0
+   }
+  ],
+  "pass": true
+ },
+ {
+  "seg": "expl",
+  "local": 11.38,
+  "t": 97.819,
+  "label": "เวียดนาม 2538",
+  "checks": [
+   {
+    "dt": 0,
+    "id": "VNM",
+    "x": 551,
+    "y": 901,
+    "inFrame": true,
+    "highlight": 0.15,
+    "camState": "BRUNEI_FOCUS",
+    "camSpeed": 79
+   },
+   {
+    "dt": 0.6,
+    "id": "VNM",
+    "x": 553,
+    "y": 904,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "VIETNAM_FOCUS",
+    "camSpeed": 0
+   }
+  ],
+  "pass": true
+ },
+ {
+  "seg": "expl",
+  "local": 14.78,
+  "t": 101.219,
+  "label": "เมียนมา 2540",
+  "checks": [
+   {
+    "dt": 0,
+    "id": "MMR",
+    "x": 492,
+    "y": 716,
+    "inFrame": true,
+    "highlight": 0.15,
+    "camState": "VIETNAM_FOCUS",
+    "camSpeed": 0
+   },
+   {
+    "dt": 0.6,
+    "id": "MMR",
+    "x": 492,
+    "y": 716,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "MYANMAR_FOCUS",
+    "camSpeed": 0
+   }
+  ],
+  "pass": true
+ },
+ {
+  "seg": "ans",
+  "local": 2.56,
+  "t": 163.46,
+  "label": "answer อินโดนีเซีย",
+  "checks": [
+   {
+    "dt": 0,
+    "id": "IDN",
+    "x": 523,
+    "y": 955,
+    "inFrame": true,
+    "highlight": 0.18,
+    "camState": "QUIZ_VIEW2",
+    "camSpeed": 547
+   },
+   {
+    "dt": 0.6,
+    "id": "IDN",
+    "x": 522,
+    "y": 920,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "FIVE_FOUNDERS_VIEW",
+    "camSpeed": 0
+   }
+  ],
+  "pass": true
+ },
+ {
+  "seg": "ans",
+  "local": 3.7,
+  "t": 164.6,
+  "label": "answer มาเลเซีย",
+  "checks": [
+   {
+    "dt": 0,
+    "id": "MYS",
+    "x": 302,
+    "y": 828,
+    "inFrame": true,
+    "highlight": 0.18,
+    "camState": "FIVE_FOUNDERS_VIEW",
+    "camSpeed": 0
+   },
+   {
+    "dt": 0.6,
+    "id": "MYS",
+    "x": 302,
+    "y": 828,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "FIVE_FOUNDERS_VIEW",
+    "camSpeed": 0
+   }
+  ],
+  "pass": true
+ },
+ {
+  "seg": "ans",
+  "local": 4.8,
+  "t": 165.7,
+  "label": "answer ฟิลิปปินส์",
+  "checks": [
+   {
+    "dt": 0,
+    "id": "PHL",
+    "x": 687,
+    "y": 688,
+    "inFrame": true,
+    "highlight": 0.18,
+    "camState": "FIVE_FOUNDERS_VIEW",
+    "camSpeed": 0
+   },
+   {
+    "dt": 0.6,
+    "id": "PHL",
+    "x": 687,
+    "y": 688,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "FIVE_FOUNDERS_VIEW",
+    "camSpeed": 0
+   }
+  ],
+  "pass": true
+ },
+ {
+  "seg": "ans",
+  "local": 5.7,
+  "t": 166.6,
+  "label": "answer สิงคโปร์",
+  "checks": [
+   {
+    "dt": 0,
+    "id": "SGP",
+    "x": 335,
+    "y": 881,
+    "inFrame": true,
+    "highlight": 0.18,
+    "camState": "FIVE_FOUNDERS_VIEW",
+    "camSpeed": 0
+   },
+   {
+    "dt": 0.6,
+    "id": "SGP",
+    "x": 335,
+    "y": 881,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "FIVE_FOUNDERS_VIEW",
+    "camSpeed": 0
+   }
+  ],
+  "pass": true
+ },
+ {
+  "seg": "ans",
+  "local": 6.76,
+  "t": 167.66,
+  "label": "answer ไทย",
+  "checks": [
+   {
+    "dt": 0,
+    "id": "THA",
+    "x": 297,
+    "y": 630,
+    "inFrame": true,
+    "highlight": 0.18,
+    "camState": "FIVE_FOUNDERS_VIEW",
+    "camSpeed": 0
+   },
+   {
+    "dt": 0.6,
+    "id": "THA",
+    "x": 297,
+    "y": 630,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "FIVE_FOUNDERS_VIEW",
+    "camSpeed": 0
+   }
+  ],
+  "pass": true
+ },
+ {
+  "seg": "ans",
+  "local": 28.42,
+  "t": 189.32,
+  "label": "final อินโดนีเซีย",
+  "checks": [
+   {
+    "dt": 0,
+    "id": "IDN",
+    "x": 522,
+    "y": 920,
+    "inFrame": true,
+    "highlight": 0.18,
+    "camState": "FIVE_FOUNDERS_VIEW",
+    "camSpeed": 0
+   },
+   {
+    "dt": 0.6,
+    "id": "IDN",
+    "x": 522,
+    "y": 920,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "FIVE_FOUNDERS_VIEW",
+    "camSpeed": 0
+   }
+  ],
+  "pass": true
+ },
+ {
+  "seg": "ans",
+  "local": 29.18,
+  "t": 190.08,
+  "label": "final มาเลเซีย",
+  "checks": [
+   {
+    "dt": 0,
+    "id": "MYS",
+    "x": 302,
+    "y": 828,
+    "inFrame": true,
+    "highlight": 0.18,
+    "camState": "FIVE_FOUNDERS_VIEW",
+    "camSpeed": 0
+   },
+   {
+    "dt": 0.6,
+    "id": "MYS",
+    "x": 302,
+    "y": 828,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "FIVE_FOUNDERS_VIEW",
+    "camSpeed": 0
+   }
+  ],
+  "pass": true
+ },
+ {
+  "seg": "ans",
+  "local": 29.86,
+  "t": 190.76,
+  "label": "final ฟิลิปปินส์",
+  "checks": [
+   {
+    "dt": 0,
+    "id": "PHL",
+    "x": 687,
+    "y": 688,
+    "inFrame": true,
+    "highlight": 0.18,
+    "camState": "FIVE_FOUNDERS_VIEW",
+    "camSpeed": 0
+   },
+   {
+    "dt": 0.6,
+    "id": "PHL",
+    "x": 687,
+    "y": 688,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "FIVE_FOUNDERS_VIEW",
+    "camSpeed": 0
+   }
+  ],
+  "pass": true
+ },
+ {
+  "seg": "ans",
+  "local": 31.46,
+  "t": 192.36,
+  "label": "final สิงคโปร์",
+  "checks": [
+   {
+    "dt": 0,
+    "id": "SGP",
+    "x": 335,
+    "y": 881,
+    "inFrame": true,
+    "highlight": 0.18,
+    "camState": "FIVE_FOUNDERS_VIEW",
+    "camSpeed": 0
+   },
+   {
+    "dt": 0.6,
+    "id": "SGP",
+    "x": 335,
+    "y": 881,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "FIVE_FOUNDERS_VIEW",
+    "camSpeed": 0
+   }
+  ],
+  "pass": true
+ },
+ {
+  "seg": "ans",
+  "local": 32.54,
+  "t": 193.44,
+  "label": "final ไทย",
+  "checks": [
+   {
+    "dt": 0,
+    "id": "THA",
+    "x": 297,
+    "y": 630,
+    "inFrame": true,
+    "highlight": 0.18,
+    "camState": "FIVE_FOUNDERS_VIEW",
+    "camSpeed": 0
+   },
+   {
+    "dt": 0.6,
+    "id": "THA",
+    "x": 297,
+    "y": 630,
+    "inFrame": true,
+    "highlight": 1,
+    "camState": "FIVE_FOUNDERS_VIEW",
+    "camSpeed": 0
+   }
+  ],
+  "pass": true
+ }
+]

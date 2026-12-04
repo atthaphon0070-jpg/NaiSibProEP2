@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8">
+<title>NaiSibPro EP.70 — 5 ประเทศผู้ก่อตั้งอาเซียน</title>
+<link rel="stylesheet" href="../../shared/engine/engine.css">
+<link rel="stylesheet" href="ep70.css">
+</head><body>
+<div id="stage"><div id="main" class="scene"></div></div>
+<script src="timeline.js"></script>
+<script src="beats.js"></script>
+<script src="../../shared/engine/engine.js"></script>
+<script src="geo.js"></script>
+<script src="terrain_gl.js"></script>
+<script src="map_controller.js"></script>
+<script src="scenes.js"></script>
+<script>
+  // terrain textures must be on the GPU before the first frame is captured
+  const terrainReady = TERRAIN.init(document.getElementById('terrain'));
+  window.ready = Promise.all([window.ready, terrainReady]).then(() => { window.renderAt(0); return true; });
+</script>
+</body></html>

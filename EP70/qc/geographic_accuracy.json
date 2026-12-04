@@ -1,0 +1,99 @@
+{
+ "data": "Natural Earth 1:10m Admin 0 (borders/highlights) + Tilezen Terrain Tiles (relief); summary in maps/country_boundaries/summary.json",
+ "checks": [
+  {
+   "n": 1,
+   "item": "Thailand correctly located",
+   "result": "PASS",
+   "evidence": "THA bbox [97.3514, 5.6299, 105.651, 20.445] (lon 97.35-105.65 E, lat 5.63-20.45 N)"
+  },
+  {
+   "n": 2,
+   "item": "Bangkok correctly located",
+   "result": "PASS",
+   "evidence": "Natural Earth populated place [100.5147, 13.7519] (lon, lat); pin drawn at this point, separate from the country highlight"
+  },
+  {
+   "n": 3,
+   "item": "Malaysia includes both major regions",
+   "result": "PASS",
+   "evidence": "MYS multipolygon 17 parts, bbox [99.6452, 0.8514, 119.2743, 7.3558] spans Peninsular (99.6 E) to Sabah (119.3 E); full-country highlight used in every Malaysia shot; camera pulls from peninsula to MALAYSIA_FOCUS showing both; labels คาบสมุทรมลายู + เกาะบอร์เนียว"
+  },
+  {
+   "n": 4,
+   "item": "Singapore south of Peninsular Malaysia",
+   "result": "PASS",
+   "evidence": "SGP bbox [103.6404, 1.2648, 104.0034, 1.4486]; shown with pin + magnifier inset (inset R=42000 vs main R=12000, labelled ภาพขยาย); real geometry not enlarged in the main map"
+  },
+  {
+   "n": 5,
+   "item": "Indonesia's islands represented",
+   "result": "PASS",
+   "evidence": "IDN 263 polygons kept (Sumatra to Papua, bbox [95.0127, -10.9211, 140.9772, 5.9101]); highlight sweeps west->east across the archipelago; wide INDONESIA_FOCUS framing"
+  },
+  {
+   "n": 6,
+   "item": "Philippines accurately located",
+   "result": "PASS",
+   "evidence": "PHL 92 polygons, bbox [116.9558, 4.6557, 126.6177, 21.1184], east of mainland SE Asia and north of Indonesia"
+  },
+  {
+   "n": 7,
+   "item": "Brunei on Borneo",
+   "result": "PASS",
+   "evidence": "BRN bbox [113.9988, 4.0167, 115.3607, 5.0572] (both parts); pin + magnifier inset"
+  },
+  {
+   "n": 8,
+   "item": "Vietnam correctly located",
+   "result": "PASS",
+   "evidence": "VNM bbox [102.1187, 8.5656, 109.4724, 23.3663]"
+  },
+  {
+   "n": 9,
+   "item": "Myanmar correctly located",
+   "result": "PASS",
+   "evidence": "MMR bbox [92.1783, 9.7949, 101.1739, 28.5385]"
+  },
+  {
+   "n": 10,
+   "item": "Labels match highlighted countries",
+   "result": "PASS",
+   "evidence": "labels and highlights driven by the same country id (scenes.js ANCHOR_LL/TH_NAME/HLS); qc/sync_check.json 28/28 cues pass"
+  },
+  {
+   "n": 11,
+   "item": "Flags match labels",
+   "result": "PASS",
+   "evidence": "flag file chosen from the same id map CC: THA th, MYS my, SGP sg, IDN id, PHL ph, BRN bn, VNM vn, MMR mm (flag-icons ISO 3166 codes)"
+  },
+  {
+   "n": 12,
+   "item": "No camera cue presents the wrong country",
+   "result": "PASS",
+   "evidence": "maps/sync_check.js evaluates the live page at each spoken country word and +0.6 s: anchor in frame + highlight >0.5 for all 28 cues (qc/beat_map.md)"
+  },
+  {
+   "n": 13,
+   "item": "No fictional geography",
+   "result": "PASS",
+   "evidence": "all land/sea from Natural Earth vectors and measured elevation tiles; simplification only (Douglas-Peucker, 0.0015-0.06 deg); no generated imagery"
+  },
+  {
+   "n": 14,
+   "item": "Boundaries from reliable data",
+   "result": "PASS",
+   "evidence": "Natural Earth v5 Admin 0 (de facto view); disputed Spratly/Scarborough features not attributed to any highlighted country"
+  },
+  {
+   "n": 15,
+   "item": "No graphic hides essential geography",
+   "result": "PASS",
+   "evidence": "country cards sit at the top (y 300-470); tags at the bottom; Singapore/Brunei tags use leader lines/insets; contact sheets reviewed"
+  }
+ ],
+ "notes": [
+  "Terrain relief is vertically exaggerated (x7-16, animated) for readability; horizontal positions are untouched.",
+  "Colours are a height-based tint, not satellite imagery."
+ ]
+}

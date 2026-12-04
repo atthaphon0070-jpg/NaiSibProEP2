@@ -1,0 +1,21 @@
+EP70 narration (ElevenLabs, supplied in ZIP; byte-identical copies, '.mp3.mp3' renamed to '.mp3')
+01_hook.mp3                   24.529 s  66010e387f0c8acb
+02_story.mp3                  22.596 s  64daab2b294c5c97
+03_knowledge.mp3              39.314 s  f6288ffa1e42e281
+04_explanation.mp3            29.231 s  a80ba864c840925e
+05_quiz.mp3                   40.202 s  6d5768006931aa85
+06_answer.mp3                 33.228 s  c4d9541b258d4f6f
+07_promotion.mp3              26.828 s  e0d40796d714da5b
+
+Timeline (s):
+  hook   start    0.000  len  24.529
+  story  start   24.529  len  22.596
+  know   start   47.125  len  39.314
+  expl   start   86.439  len  29.231
+  quiz   start  115.670  len  40.202
+  cd     start  155.900  len   5.000
+  ans    start  160.900  len  33.228
+  promo  start  194.128  len  26.828
+  end (incl. 1.8 s end-card tail) 222.756
+
+Narration total 215.928 s + countdown 5.000 s (+0.028 s frame-alignment pad)

@@ -1,0 +1,83 @@
+{
+ "sources": [
+  {
+   "url": "https://asean.org/the-founding-of-asean/",
+   "note": "direct fetch blocked by this session's network; content confirmed via web search results from asean.org"
+  },
+  {
+   "url": "https://asean.org/asean-milestone/",
+   "note": "Brunei 7 Jan 1984, Viet Nam 28 Jul 1995, Lao PDR and Myanmar 23 Jul 1997, Cambodia 30 Apr 1999, Timor-Leste 26 Oct 2025 (11 members)"
+  },
+  {
+   "url": "https://agreement.asean.org/media/download/20140117154159.pdf",
+   "note": "The ASEAN Declaration (Bangkok Declaration), Bangkok, 8 August 1967"
+  }
+ ],
+ "checks": [
+  {
+   "item": "ASEAN founding date 8 August 1967",
+   "result": "PASS",
+   "evidence": "date card '8 สิงหาคม 2510 / 8 August 1967'; narration 02_story"
+  },
+  {
+   "item": "Thai date 8 สิงหาคม พ.ศ. 2510",
+   "result": "PASS",
+   "evidence": "1967 + 543 = 2510"
+  },
+  {
+   "item": "Founding location Bangkok",
+   "result": "PASS",
+   "evidence": "Bangkok pin + label 'กรุงเทพมหานคร / Bangkok, Thailand'"
+  },
+  {
+   "item": "Founding document Bangkok Declaration",
+   "result": "PASS",
+   "evidence": "'ปฏิญญากรุงเทพ / Bangkok Declaration' card, marked as an educational illustration"
+  },
+  {
+   "item": "Founders ID, MY, PH, SG, TH",
+   "result": "PASS",
+   "evidence": "five founder highlights, cards and recap"
+  },
+  {
+   "item": "Brunei joined 1984 (พ.ศ. 2527)",
+   "result": "PASS",
+   "evidence": "on-screen 'พ.ศ. 2527'"
+  },
+  {
+   "item": "Vietnam joined 1995 (พ.ศ. 2538)",
+   "result": "PASS",
+   "evidence": "on-screen 'พ.ศ. 2538'"
+  },
+  {
+   "item": "Myanmar joined 1997 (พ.ศ. 2540)",
+   "result": "PASS",
+   "evidence": "on-screen 'พ.ศ. 2540'"
+  },
+  {
+   "item": "Brunei/Vietnam/Myanmar not presented as founders",
+   "result": "PASS",
+   "evidence": "shown in slate 'later' style with 'เข้าร่วมภายหลัง'; never in founder colour"
+  },
+  {
+   "item": "Founding vs current membership not confused",
+   "result": "PASS",
+   "evidence": "current count (11, incl. Timor-Leste 2025) not stated on screen; 'สมาชิกปัจจุบัน ≠ ผู้ก่อตั้งทั้งหมด'"
+  },
+  {
+   "item": "Quiz options match approved text",
+   "result": "PASS",
+   "evidence": "ก ไทย – มาเลเซีย – ฟิลิปปินส์ – สิงคโปร์ – บรูไน | ข ไทย – อินโดนีเซีย – มาเลเซีย – สิงคโปร์ – เวียดนาม | ค อินโดนีเซีย – มาเลเซีย – ฟิลิปปินส์ – สิงคโปร์ – ไทย | ง อินโดนีเซีย – มาเลเซีย – ฟิลิปปินส์ – ไทย – เมียนมา (wrapped onto 2 lines, wording unchanged)"
+  },
+  {
+   "item": "Question text",
+   "result": "PASS",
+   "evidence": "ข้อใดประกอบด้วยประเทศผู้ร่วมก่อตั้งอาเซียนครบทั้ง 5 ประเทศ? (2-line wrap only)"
+  },
+  {
+   "item": "Correct answer ค",
+   "result": "PASS",
+   "evidence": "green state only on option index 2 (ค), gated after the countdown"
+  }
+ ]
+}
