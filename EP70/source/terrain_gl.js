@@ -6,7 +6,7 @@
   in vec2 p; void main(){ gl_Position = vec4(p,0.,1.); }`;
   const FS = `#version 300 es
   precision highp float;
-  uniform vec2 uRes; uniform vec2 uOff; uniform float uOy;
+  uniform vec2 uRes; uniform vec2 uOff; uniform float uOy; uniform vec2 uVp;
   uniform vec2 uCam; uniform float uR; uniform float uHd; uniform float uPit; uniform float uTime;
   uniform float uExag; uniform float uCloud; uniform vec3 uSun; uniform float uSat;
   uniform sampler2D tW; uniform sampler2D tS;
@@ -39,7 +39,7 @@
     return c;
   }
   void main(){
-    vec2 fc = vec2(gl_FragCoord.x, uRes.y - gl_FragCoord.y);
+    vec2 fc = vec2(gl_FragCoord.x - uVp.x, uRes.y - (gl_FragCoord.y - uVp.y));   // viewport-local pixel
     float Xp = fc.x - uRes.x*.5 - uOff.x, Yp = fc.y - uRes.y*.5 - uOy;
     float s = sin(uPit)/(uRes.y*.9), cp = cos(uPit);
     float Yr = Yp/(cp + Yp*s); float Xr = Xp*(1. - Yr*s);
@@ -133,7 +133,7 @@
     const b = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, b);
     gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
     const loc = gl.getAttribLocation(prog, 'p'); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
-    ['uRes', 'uOff', 'uOy', 'uCam', 'uR', 'uHd', 'uPit', 'uTime', 'uExag', 'uCloud', 'uSun', 'uSat', 'tW', 'tS'].forEach(n => U[n] = gl.getUniformLocation(prog, n));
+    ['uVp', 'uRes', 'uOff', 'uOy', 'uCam', 'uR', 'uHd', 'uPit', 'uTime', 'uExag', 'uCloud', 'uSun', 'uSat', 'tW', 'tS'].forEach(n => U[n] = gl.getUniformLocation(prog, n));
     return Promise.all([loadImg('terrain_world.png'), loadImg('terrain_sea.png')]).then(([w, s]) => {
       tex(w, 0); tex(s, 1); gl.uniform1i(U.tW, 0); gl.uniform1i(U.tS, 1); ready = true;
     });
@@ -145,7 +145,7 @@
     gl.enable(gl.SCISSOR_TEST); gl.scissor(x, canvas.height - y - h, w, h);
     gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
     const D = Math.PI / 180;
-    gl.uniform2f(U.uRes, w, h); gl.uniform2f(U.uOff, 0, 0); gl.uniform1f(U.uOy, cam.oy || 0);
+    gl.uniform2f(U.uVp, x, canvas.height - y - h); gl.uniform2f(U.uRes, w, h); gl.uniform2f(U.uOff, 0, 0); gl.uniform1f(U.uOy, cam.oy || 0);
     gl.uniform2f(U.uCam, cam.lon * D, cam.lat * D); gl.uniform1f(U.uR, cam.R);
     gl.uniform1f(U.uHd, (cam.hd || 0) * D); gl.uniform1f(U.uPit, (cam.pt || 0) * D); gl.uniform1f(U.uTime, t);
     gl.uniform1f(U.uExag, exag); gl.uniform1f(U.uCloud, cloud); gl.uniform1f(U.uSat, sat);

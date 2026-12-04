@@ -1,0 +1,31 @@
+{
+ "duration_s": 5,
+ "fps": 30,
+ "frames": 150,
+ "first_frame": 4677,
+ "last_frame": 4826,
+ "numerals_in_order": [
+  "5",
+  "4",
+  "3",
+  "2",
+  "1"
+ ],
+ "frames_per_numeral": {
+  "1": 30,
+  "2": 30,
+  "3": 30,
+  "4": 30,
+  "5": 30
+ },
+ "answer_revealed_before_countdown_end": false,
+ "first_green_frame": 4859,
+ "reveal_time_s": 161.94,
+ "narration_during_countdown": "none (narration RMS 0.0 over 155.900-160.900 s in the master narration track)",
+ "ticks": "5 ticks at 155.90, 156.90, 157.90, 158.90, 159.90 s (measured peaks in final MP4 audio)",
+ "audio_06_starts_s": 160.9,
+ "audio_06_after_countdown": true,
+ "source_audio_contains_countdown": "no (05_quiz ends with 'ให้เวลาคิด 5 วินาที'; 06_answer starts with 'เฉลย')",
+ "method": "maps/post_qc.js evaluates the page at every frame 4674-4867; same deterministic renderAt(t) that produced the MP4 frames",
+ "result": "PASS"
+}

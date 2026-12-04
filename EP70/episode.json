@@ -76,7 +76,7 @@
     "peak": 0.085
   },
   "master": {
-    "gain_db": 2.0,
+    "gain_db": 0.5,
     "limit": 0.891
   }
 }

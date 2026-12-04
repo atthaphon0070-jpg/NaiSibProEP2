@@ -1,6 +1,6 @@
 # NaiSibPro EP.70 — 5 ประเทศผู้ก่อตั้งอาเซียน (Cinematic Map)
 
-**Final video:** `output/NaiSibPro_EP70_ASEAN_Five_Founding_Countries_Cinematic_Map.mp4` (1080×1920, 9:16, 30 fps CFR, H.264 High yuv420p, AAC 48 kHz stereo). It runs **222.8 s**.
+**Final video:** `output/NaiSibPro_EP70_ASEAN_Five_Founding_Countries_Cinematic_Map.mp4` (1080×1920, 9:16, 30 fps CFR, H.264 High yuv420p CRF 22, AAC 48 kHz stereo, 91 MB). It runs **222.7 s** at −13.6 LUFS integrated with a −0.5 dBTP peak.
 
 The 180 s target can't be met without cutting the narration. The seven supplied recordings alone run 215.9 s, and the countdown adds 5 s. The narration is kept whole: no trimming and no speed change.
 
@@ -41,7 +41,7 @@ node EP70/maps/sync_check.js && node EP70/maps/post_qc.js                    # Q
 | 7 | เฉลย, ค turns green on "ข้อ ค" (161.94 s); map proof; ก/ข/ง corrections; final recap | 06_answer.mp3 | 160.900 | 33.228 |
 | 8 | Comment prompt, map pull-back, trap reminder, logo, หมื่นข้อ / อัปเดตทุกสัปดาห์, LIKE · SHARE · FOLLOW | 07_promotion.mp3 | 194.128 | 26.828 (+1.8 s end-card hold) |
 
-The narration is the seven supplied files, byte-identical. Only the doubled `.mp3.mp3` extension was dropped. Faster-whisper word timestamps and silence detection were used **only to read the timing** (`qc/narration_word_timing.json`); no voice was generated. The mix applies one uniform +2 dB gain and a −1 dBFS peak limiter to bring the narration to the series' loudness.
+The narration is the seven supplied files, byte-identical. Only the doubled `.mp3.mp3` extension was dropped. Faster-whisper word timestamps and silence detection were used **only to read the timing** (`qc/narration_word_timing.json`); no voice was generated. The mix applies one uniform +0.5 dB gain and a −1 dBFS peak limiter to bring the narration to the series' loudness.
 
 ## Files
 - `source/` holds the page:

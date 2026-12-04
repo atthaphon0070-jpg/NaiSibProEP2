@@ -253,9 +253,9 @@
   countryCard('sg', 'สิงคโปร์', 'SINGAPORE', kn + kB.singapore - .2, kn + 19.2);
   bottomTag('ปลายคาบสมุทรมลายู', kn + kB.tip + .2, kn + kB.singapore - .3);
   anchor(ANCHOR_LL.SGP, pinHTML(), kn + 14.9, kn + 19.3, { sfx: false });
-  magnifier({ a: kn + 15.1, b: kn + 19.3, x: 540, y: 1120, size: 330, label: 'ภาพขยาย (ขนาดจริงเล็กมาก)', target: ANCHOR_LL.SGP,
+  magnifier({ a: kn + 15.1, b: kn + 19.3, x: 540, y: 1075, size: 330, label: 'ภาพขยาย (ขนาดจริงเล็กมาก)', target: ANCHOR_LL.SGP,
     cam: { lon: 103.82, lat: 1.36, R: 42000, hd: 0, pt: 0 }, hl: [{ id: 'SGP', a: 0, b: 1e9, lw: 4 }] });
-  bottomTag('ประเทศเล็ก แต่เป็น 1 ใน 5 ผู้ก่อตั้ง', kn + kB.small + .2, kn + 19.3, 'soft', 1370);
+  bottomTag('ประเทศเล็ก แต่เป็น 1 ใน 5 ผู้ก่อตั้ง', kn + kB.small + .2, kn + 19.3, 'soft', 1300);
 
   countryCard('id', 'อินโดนีเซีย', 'INDONESIA', kn + kB.indonesia - .15, kn + 24.9);
   bottomTag('ประเทศหมู่เกาะขนาดใหญ่ ทางตอนใต้', kn + kB.archipelago + .2, kn + 24.9);
