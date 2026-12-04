@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<title>NaiSibPro EP.72 — ติมอร์-เลสเต สมาชิกใหม่ล่าสุดของอาเซียน</title>
+<link rel="stylesheet" href="../../shared/engine/engine.css">
+<link rel="stylesheet" href="style_blue_pop_atlas.css">
+<script src="timeline.js"></script>
+<script src="vendor/three.min.js"></script>
+<script src="map_data.js"></script>
+<script src="map_controller.js"></script>
+</head>
+<body>
+<div id="stage">
+  <div id="maplayer"></div>
+  <div id="veil"></div>
+  <div id="vign"></div>
+  <div id="deco"></div>
+  <div id="labels"></div>
+
+  <!-- ===== SCENE 01 HOOK ===== -->
+  <div class="scene" id="s1">
+    <div id="h-title" class="abs c" style="left:0;top:285px;width:1080px;height:440px;transform-origin:50% 0">
+      <div class="ctr" style="top:0"><div class="bpill" style="font-size:50px;padding:16px 44px"><svg width="52" height="52" viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z" fill="#fff"/><path d="M12 7l1.5 3 3.3.4-2.4 2.3.6 3.3L12 14.4 9 16l.6-3.3-2.4-2.3 3.3-.4z" fill="#1F7FE6"/></svg>เตรียมสอบนายสิบตำรวจ</div></div>
+      <div class="ctr" style="top:112px"><div class="bpill white" style="font-size:38px;padding:10px 34px">วิชาสังคมศึกษา</div></div>
+      <div class="ctr stk" style="top:190px;font-size:104px;line-height:1.12;text-align:center;flex-direction:column;align-items:center">
+        <div>สมาชิกใหม่ล่าสุด</div><div>ของ<span style="color:#1F7FE6">อาเซียน</span></div></div>
+      <div id="h-new" class="abs c" style="left:858px;top:150px"><div class="bpill pink" style="font-size:34px;padding:8px 22px;transform:rotate(8deg)">NEW!</div></div>
+    </div>
+    <div id="h-line" class="abs c stk" style="left:0;width:1080px;top:598px;text-align:center;font-size:58px">อาเซียนไม่ได้มีแค่ <span style="color:#1F7FE6">10</span> ประเทศแล้ว!</div>
+    <div id="h-count" class="bcard c" style="left:260px;top:690px;width:560px;height:300px">
+      <div style="position:absolute;left:0;right:0;top:26px;text-align:center;font-weight:700;font-size:36px;color:var(--muted)">ประเทศสมาชิกอาเซียน</div>
+      <div id="h-num" style="position:absolute;left:0;right:0;top:66px;text-align:center;font-weight:800;font-size:190px;line-height:1.1;color:var(--ink)">0</div>
+      <div id="h-num2" style="position:absolute;left:0;right:0;top:66px;text-align:center;font-weight:800;font-size:190px;line-height:1.1;color:var(--pk);opacity:0">11</div>
+    </div>
+    <div id="h-pop" class="pop c" style="--tx:78%">สมาชิกใหม่!</div>
+    <div id="h-name" class="bcard c" style="left:90px;top:660px;width:900px;height:250px">
+      <div id="h-flag" style="position:absolute;left:44px;top:62px"></div>
+      <div style="position:absolute;left:250px;top:28px;font-weight:800;font-size:92px;line-height:1.15;color:var(--ink)">ติมอร์-เลสเต</div>
+      <div style="position:absolute;left:254px;top:150px;font-weight:700;font-size:40px;color:var(--b1);white-space:nowrap">Timor-Leste <span style="color:var(--pk)">• สมาชิกลำดับที่ 11</span></div>
+    </div>
+    <div id="h-chips" class="ctr" style="top:1590px;gap:22px"></div>
+    <div id="h-exam" class="abs c" style="left:610px;top:600px"><div class="bpill pink" style="font-size:36px;padding:10px 26px;transform:rotate(-5deg)">ข้อสอบชอบออก!</div></div>
+  </div>
+
+  <!-- ===== SCENE 02 STORY ===== -->
+  <div class="scene" id="s2">
+    <div id="st-caps"></div>
+    <div id="st-compass" class="abs c" style="left:890px;top:330px;width:130px;height:130px">
+      <svg width="130" height="130" viewBox="0 0 100 100"><circle cx="50" cy="50" r="44" fill="#fff" stroke="#3CC8FF" stroke-width="5"/><path d="M50 12l10 38H40z" fill="#FF5FA2"/><path d="M50 88l10-38H40z" fill="#BFD7F2"/><text x="50" y="38" text-anchor="middle" font-family="Prompt" font-weight="800" font-size="16" fill="#fff">N</text></svg></div>
+    <div id="st-dir" class="ctr" style="top:1560px;gap:20px">
+      <div class="bpill white" style="font-size:36px;padding:14px 28px;color:var(--b1)">◀ ตะวันตก = อินโดนีเซีย</div>
+      <div class="bpill pink" style="font-size:36px;padding:14px 28px">ตะวันออก = ติมอร์-เลสเต ▶</div></div>
+  </div>
+
+  <!-- ===== SCENE 03 KNOWLEDGE ===== -->
+  <div class="scene" id="s3">
+    <div id="k-hdr" class="ctr c" style="top:262px"><div class="bpill" style="font-size:46px;padding:14px 40px 14px 18px"><div class="num">4</div>ข้อที่ต้องจำ!</div></div>
+    <div id="k-facts"></div>
+    <div id="k-sum" class="ctr c" style="top:1525px"><div class="bpill pink" style="font-size:40px;padding:16px 36px">ติมอร์-เลสเต • ลำดับที่ 11 • ดิลี • 2568</div></div>
+  </div>
+
+  <!-- ===== SCENE 04 EXPLANATION (2565 vs 2568) ===== -->
+  <div class="scene" id="s4">
+    <div id="x-hdr" class="ctr c" style="top:262px"><div class="bpill pink" style="font-size:46px;padding:14px 40px 14px 18px"><div class="num" style="color:var(--pk)">!</div>กับดักข้อสอบ: 2565 vs 2568</div></div>
+    <svg id="x-line" class="abs" style="left:0;top:960px" width="1080" height="100"><defs><linearGradient id="xlg" gradientUnits="userSpaceOnUse" x1="110" y1="0" x2="970" y2="0"><stop offset="0" stop-color="#3CC8FF"/><stop offset="1" stop-color="#1F7FE6"/></linearGradient></defs>
+      <path id="x-path" d="M110 50 H970" stroke="url(#xlg)" stroke-width="18" stroke-linecap="round" fill="none"/><path id="x-head" d="M955 26 L990 50 L955 74" stroke="#1F7FE6" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+    <div id="x-n1" class="node" style="left:285px;top:1010px"></div>
+    <div id="x-n2" class="node" style="left:795px;top:1010px"></div>
+    <div id="x-y1" class="yr c" style="left:285px;top:790px;background:#fff;color:var(--b1);box-shadow:0 16px 34px rgba(15,60,140,.25),0 0 0 6px #fff,0 0 0 12px #3CC8FF">2565</div>
+    <div id="x-y2" class="yr c" style="left:795px;top:790px;background:linear-gradient(180deg,#FF7DB4,#FF5FA2);color:#fff;box-shadow:0 16px 34px rgba(255,95,162,.45),0 0 0 6px #fff">2568</div>
+    <div id="x-c1" class="tlcard c" style="left:50px;top:1080px">
+      <div id="x-c1a" class="tlchip c" style="background:#E3F4FF;color:var(--ink)">✔ เห็นชอบในหลักการ</div>
+      <div id="x-c1b" class="tlchip c" style="background:#E3F4FF;color:var(--ink)">👁 ผู้สังเกตการณ์</div>
+      <div id="x-c1c" class="tlchip c" style="background:#F1F4F9;color:var(--muted);font-size:30px">ยังไม่ใช่สมาชิกเต็มตัว</div>
+    </div>
+    <div id="x-c2" class="tlcard c" style="left:560px;top:1080px">
+      <div style="font-weight:800;font-size:40px;line-height:1.3;color:var(--ink)">สมาชิกอาเซียน<br>อย่างเป็นทางการ</div>
+      <div id="x-c2b" class="tlchip c" style="background:linear-gradient(90deg,#FF5FA2,#FF8FC0);color:#fff">สมาชิกลำดับที่ 11</div>
+      <div id="x-stamp" class="abs c" style="right:-26px;top:-40px;width:104px;height:104px;border-radius:50%;background:#1F7FE6;display:grid;place-items:center;box-shadow:0 0 0 7px #fff,0 10px 20px rgba(15,60,140,.35)"></div>
+    </div>
+    <div id="x-rule" class="bcard c" style="left:70px;top:1480px;width:940px;height:178px">
+      <div style="position:absolute;left:0;right:0;top:22px;text-align:center;font-weight:700;font-size:38px;color:var(--ink)">โจทย์ถาม "เข้าเป็นสมาชิกอย่างเป็นทางการ"</div>
+      <div style="position:absolute;left:0;right:0;top:82px;text-align:center;font-weight:800;font-size:56px;color:var(--b1)">ต้องตอบ ปี <span style="color:var(--pk)">2568</span></div>
+    </div>
+  </div>
+
+  <!-- ===== SCENES 05–07 QUIZ, COUNTDOWN, ANSWER ===== -->
+  <div class="scene" id="s5">
+    <div id="q-hdr" class="ctr c" style="top:240px"><div class="bpill" style="font-size:44px;padding:12px 38px 12px 16px"><div class="num">?</div>ทดสอบความรู้</div></div>
+    <div id="q-hdr2" class="ctr c" style="top:240px"><div class="bpill" style="font-size:48px;padding:12px 44px;background:linear-gradient(90deg,#1FAF6B,#5FE0A2);box-shadow:0 12px 26px rgba(31,175,107,.45)">เฉลย!</div></div>
+    <div id="q-panel" class="qpanel c" style="top:340px"><div class="q">ข้อใดกล่าวถูกต้องเกี่ยวกับ<br>ประเทศสมาชิกใหม่ล่าสุดของอาเซียน?</div></div>
+    <div id="q-opts"></div>
+    <div id="q-think" class="ctr c" style="top:1430px"><div class="bpill white" style="font-size:40px;padding:14px 34px">🤔 ลองคิดดู…</div></div>
+    <div id="q-cd" class="abs c" style="left:390px;top:1390px"></div>
+    <div id="a-reveal" class="ctr c" style="top:1388px"><div class="bpill" style="font-size:56px;padding:14px 48px;background:linear-gradient(90deg,#1FAF6B,#5FE0A2);box-shadow:0 14px 30px rgba(31,175,107,.5)">เฉลย! ข้อ ค.</div></div>
+    <div id="a-ok" class="abs" style="left:70px;top:1510px;width:940px;display:grid;grid-template-columns:1fr 1fr;gap:16px"></div>
+    <div id="a-fix"></div>
+    <div id="a-conf" class="abs" style="inset:0"></div>
+  </div>
+  <div class="scene" id="s7">
+    <div id="l-hdr" class="ctr c" style="top:1150px"><div class="bpill pink" style="font-size:44px;padding:12px 40px">จำให้แม่น!</div></div>
+    <div id="l-card" class="bcard c" style="left:60px;top:1240px;width:960px;height:280px">
+      <div style="position:absolute;left:0;right:0;top:34px;text-align:center;font-weight:800;font-size:70px;line-height:1.2;color:var(--ink)">ติมอร์-เลสเต — ดิลี</div>
+      <div style="position:absolute;left:0;right:0;top:144px;text-align:center;font-weight:800;font-size:70px;line-height:1.2;color:var(--b1)">สมาชิกที่ 11 — ปี <span style="color:var(--pk)">2568</span></div>
+    </div>
+    <div id="l-mas" class="abs" style="left:40px;top:1530px;transform-origin:50% 100%"><img src="../../shared/brand/mascot_pose.png" style="height:420px;filter:drop-shadow(0 16px 20px rgba(15,60,140,.3))"></div>
+  </div>
+
+  <!-- ===== SCENE 08 PROMOTION ===== -->
+  <div class="scene" id="s8">
+    <div id="p-logo" class="abs c" style="left:370px;top:300px;width:340px"><img src="../../shared/brand/logo.png" style="width:340px;filter:drop-shadow(0 14px 20px rgba(15,60,140,.35))"></div>
+    <div id="p-word" class="ctr c stk" style="top:680px;font-size:92px;color:var(--b1)">NaiSibPro</div>
+    <div id="p-l1" class="ctr c" style="top:820px"><div class="bpill" style="font-size:48px;padding:16px 44px">ฝึกข้อสอบต่อกับ NaiSibPro</div></div>
+    <div id="p-l2" class="bcard c" style="left:150px;top:960px;width:780px;height:260px">
+      <div style="position:absolute;left:0;right:0;top:20px;text-align:center;font-weight:700;font-size:44px;color:var(--ink)">รวมข้อสอบมากกว่าหมื่นข้อ</div>
+      <div id="p-num" style="position:absolute;left:0;right:0;top:78px;text-align:center;font-weight:800;font-size:140px;line-height:1.1;color:var(--b1)">10,000<span style="color:var(--pk)">+</span></div></div>
+    <div id="p-l3" class="ctr c" style="top:1270px"><div class="bpill pink" style="font-size:48px;padding:16px 44px"><svg width="54" height="54" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M3 10h18M8 3v4M16 3v4" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><path d="M8.5 15l2.2 2.2 4.5-4.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>อัปเดตทุกสัปดาห์</div></div>
+    <div id="p-poster" class="abs c" style="left:290px;top:290px;width:500px;height:889px;border-radius:34px;overflow:hidden;box-shadow:0 24px 50px rgba(15,60,140,.35),0 0 0 8px #fff,0 0 0 14px #3CC8FF"><img src="../../shared/brand/poster.jpg" style="width:500px;height:889px;display:block"></div>
+    <div id="p-link" class="ctr c" style="top:1250px"><div class="bpill pink" style="font-size:46px;padding:16px 40px">👉 คลิกลิงก์ที่หน้าโปรไฟล์</div></div>
+    <div id="p-btns" class="ctr" style="top:1150px;gap:34px"></div>
+    <div id="p-tag" class="ctr c stk" style="top:1440px;font-size:54px">ติววันละนิด พิชิตข้อสอบตำรวจ!</div>
+    <div id="p-conf" class="abs" style="inset:0"></div>
+  </div>
+</div>
+
+<script src="../../shared/engine/engine.js"></script>
+<script src="style_blue_pop_atlas.js"></script>
+<script src="beats.js"></script>
+<script src="country_labels.js"></script>
+<script src="quiz.js"></script>
+<script>
+const { $, clamp, lerp, E, P, tf, life, bob, h, ICON, sfx, mark } = NSP;
+const B = BEATS, G = B.GEO;
+const H = B.H, ST = B.ST, K = B.K, X = B.X, Q = B.Q, CD = B.CD, A = B.A, PR = B.PR, END = B.END;
+const LOCK = A + B.ans.lock;
+const hk = i => H + B.hook[i], sk = i => ST + B.story[i], kk = i => K + B.know[i], xk = i => X + B.expl[i], pk = i => PR + B.promo[i];
+const FLAG = s => `<svg width="${s * 2}" height="${s}" viewBox="0 0 36 18" style="border-radius:6px;box-shadow:0 0 0 4px #fff,0 6px 14px rgba(15,60,140,.3)"><rect width="36" height="18" fill="#DC241F"/><path d="M0 0L18 9L0 18Z" fill="#FFC726"/><path d="M0 0L12 9L0 18Z" fill="#000"/><path d="M4.2 6.6l.7 1.9 2-.1-1.6 1.2.6 1.9-1.6-1.1-1.6 1.1.6-1.9-1.6-1.2 2 .1z" fill="#fff" transform="rotate(-24 4.4 9)"/></svg>`;
+
+// ---------------- map ----------------
+const MAP = MAP3D.create($('maplayer'));
+ATLAS.buildField($('deco'), 30);
+const ASEAN10 = ['Indonesia', 'Malaysia', 'Philippines', 'Singapore', 'Thailand', 'Brunei', 'Vietnam', 'Laos', 'Myanmar', 'Cambodia']; // accession order
+const TH = { Indonesia: 'อินโดนีเซีย', Malaysia: 'มาเลเซีย', Philippines: 'ฟิลิปปินส์', Singapore: 'สิงคโปร์', Thailand: 'ไทย', Brunei: 'บรูไน', Vietnam: 'เวียดนาม', Laos: 'ลาว', Myanmar: 'เมียนมา', Cambodia: 'กัมพูชา' };
+const POS = { Indonesia: [113.2, -1.2], Malaysia: [102.2, 4.2], Philippines: [122.6, 12.2], Singapore: [103.82, 1.35], Thailand: [101.0, 15.6], Brunei: [114.75, 4.55], Vietnam: [106.6, 20.2], Laos: [102.6, 19.6], Myanmar: [96.0, 21.5], Cambodia: [105.0, 12.6] };
+const LIGHT_AT = ASEAN10.map((_, i) => hk(2) + .12 + i * .34);
+const cLab = ASEAN10.map(n => LABELS.label(TH[n], { cls: 'small cyan', dy: 6 }));
+const L = {
+  tl: LABELS.label('ติมอร์-เลสเต', { cls: 'pink' }), tlS: LABELS.label('ติมอร์-เลสเต', { cls: 'pink small' }),
+  indo: LABELS.label('อินโดนีเซีย', { cls: 'cyan' }), island: LABELS.label('เกาะติมอร์', { stem: false }),
+  west: LABELS.label('อินโดนีเซีย <span class="sub">(ติมอร์ตะวันตก)</span>', { cls: 'cyan small', stem: true }),
+  dili: LABELS.label('ดิลี <span class="sub">เมืองหลวง</span>', { cls: 'pink', dy: 14 }),
+  dili2: LABELS.label('ดิลี', { cls: 'pink small', dy: 10 }),
+  oec: LABELS.label('โอเอกุสซี <span class="sub">(ของติมอร์-เลสเต)</span>', { cls: 'small' }),
+};
+const PINK = 0xFF8FC0, PINKS = 0xE8558F, CYAN = 0xB6E8FF, CYANS = 0x56B4EE;
+function styleMap(t) {
+  // ASEAN 10 light up in accession order during the hook; again (all 11) in the promo
+  ASEAN10.forEach((n, i) => {
+    let m = E.out(P(t, LIGHT_AT[i], .35)) * (1 - P(t, ST + .3, 1.2));
+    if (n === 'Indonesia') m = Math.max(m, E.out(P(t, sk(1), .6)) * (1 - P(t, K + .2, 1.0)));
+    m = Math.max(m, E.out(P(t, PR + 1.2 + i * .08, .5)));
+    MAP.setCountry(n, { color: CYAN, side: CYANS, mix: m });
+  });
+  const tm = E.out(P(t, hk(4), .4));
+  const pulse = (a) => .09 * Math.sin(Math.PI * clamp((t - a) / .6)) * (t > a ? 1 : 0);
+  MAP.setCountry('Timor-Leste', { color: PINK, side: PINKS, mix: tm, lift: tm * .03 + pulse(hk(4)) + pulse(sk(6)) + pulse(xk(3)), outline: tm > .5 ? 0xFFFFFF : 0x1B5FB8, outlineW: tm > .5 ? 3.6 : 2.6 });
+}
+function ringAt(t, a, b) {
+  if (t < a || t > b) return null;
+  const d = MAP.st.dist, k = ((t - a) / 1.3) % 1, k2 = ((t - a + .65) / 1.3) % 1;
+  return { lon: G.tlRing[0], lat: G.tlRing[1], r: d * .028 * (1 + 1.4 * k), o: (1 - k) * .85 * (1 - P(t, b - .4, .4)), r2: d * .028 * (1 + 1.4 * k2), o2: t > a + .65 ? (1 - k2) * .6 * (1 - P(t, b - .4, .4)) : 0 };
+}
+const veilKeys = [[0, 0], [X, .30], [Q - .5, .84], [A + B.ans.lock - .2, .08], [PR, 0]];
+function veilAt(t) { let v = 0; for (let i = 0; i < veilKeys.length; i++) { const [kt, val] = veilKeys[i]; if (t >= kt) v = lerp(v, val, E.inOut(clamp((t - kt) / .8))); } return v; }
+function drawMap(t) {
+  $('maplayer').style.transform = 'none';
+  MAP.setCamera(B.camAt(t));
+  styleMap(t);
+  const r = ringAt(t, hk(4), hk(5) + 1.5) || ringAt(t, sk(6), sk(7) + .5) || ringAt(t, PR + 1.5, PR + 8) || { lon: 0, lat: 0, o: 0, o2: 0 };
+  MAP.setRing(r);
+  // Dili pin: story drop → knowledge → explanation; again in the memory lock
+  const pinOn = (t >= sk(7) && t < Q - .3) || (t >= A + B.ans.lock && t < PR + .5);
+  const d0 = t >= A + B.ans.lock ? A + B.ans.lock + .3 : sk(7) + .2;
+  const drop = 1 - E.out(P(t, d0, .6)), s = MAP.st.dist * .012 * (pinOn ? E.back(P(t, d0, .5)) : 0) * (t < A ? 1 - P(t, Q - .7, .4) : 1) * (1 - P(t, PR, .4));
+  MAP.setPin({ lon: G.dili[0], lat: G.dili[1], s, bob: (drop * 6 + .25 * Math.max(0, Math.sin(t * 3))) * s });
+  MAP.render();
+  $('veil').style.opacity = veilAt(t);
+  ATLAS.drawField(t, 1 - .6 * clamp(veilAt(t) / .8));
+  // labels
+  const pinTop = MAP.TOP + 4.4 * s;
+  ASEAN10.forEach((n, i) => LABELS.place(cLab[i], MAP, POS[n][0], POS[n][1], t, LIGHT_AT[i], LIGHT_AT[i] + 1.2));
+  LABELS.place(L.indo, MAP, G.indo[0], G.indo[1], t, sk(1) + .4, sk(4));
+  LABELS.place(L.island, MAP, G.timorIsland[0], G.timorIsland[1], t, sk(2) + 1.2, sk(5) - .1);
+  LABELS.place(L.west, MAP, G.westTimor[0], G.westTimor[1], t, sk(5), K - .1);
+  const lk = t >= LOCK - .5;
+  if (lk) LABELS.place(L.tl, MAP, G.tl[0] + .3, G.tl[1] - .1, t, LOCK + .9, PR);
+  else LABELS.place(L.tl, MAP, G.tl[0], G.tl[1], t, sk(6), sk(7) - .1);
+  if (t < PR) LABELS.place(L.tlS, MAP, G.tl[0] + .25, G.tl[1] - .05, t, sk(8), Q - .6);
+  if (lk) LABELS.place(L.dili, MAP, G.dili[0], G.dili[1], t, LOCK + .6, PR, { z: pinTop });
+  else LABELS.place(L.dili, MAP, G.dili[0], G.dili[1], t, sk(7) + .6, K + 1.5, { z: pinTop });
+  LABELS.place(L.dili2, MAP, G.dili[0], G.dili[1], t, K + 1.6, Q - .6, { z: pinTop });
+  LABELS.place(L.oec, MAP, G.oecusse[0], G.oecusse[1], t, sk(8) + .4, K - .1);
+  if (t >= PR) LABELS.place(L.tlS, MAP, G.tl[0], G.tl[1], t, PR + 1.6, pk(8) - .1);
+}
+
+// ---------------- SCENE 01 HOOK ----------------
+$('h-flag').innerHTML = FLAG(84);
+const chips = ['📍 อยู่ตรงไหน?', '🏛️ เมืองหลวง?', '📅 เข้าร่วมปีไหน?'].map(s => { const e = h(`<div class="bpill white c" style="font-size:34px;padding:10px 24px">${s}</div>`); $('h-chips').appendChild(e); return e; });
+const bHook = ATLAS.burst($('s1'), 540, 840, { n: 10, r: 330 }), bName = ATLAS.burst($('s1'), 540, 785, { n: 10, r: 440 });
+function drawHook(t) {
+  const u = t - H;
+  // frame 0: the title is already fully on screen (no fade-in)
+  const sh = E.inOut(P(t, hk(2), .7));
+  tf($('h-title'), { y: lerp(0, -40, sh) + bob(t, 0, 4), s: lerp(1, .64, sh) });
+  tf($('h-new'), { s: 1 + .08 * Math.sin(t * 5), r: Math.sin(t * 2) * 4, o: 1 - sh });
+  tf($('h-line'), life(t, hk(3), hk(5) - .2, { from: .5, dy: 40 }));
+  const cl = life(t, hk(2) + .05, hk(5) - .15, { from: .4, dy: 80 });
+  tf($('h-count'), cl);
+  const n = LIGHT_AT.filter(a => t >= a).length, flip = P(t, hk(4), .5);
+  $('h-num').textContent = n;
+  const lastPop = Math.max(...LIGHT_AT.filter(a => t >= a), -9);
+  tf($('h-num'), { s: 1 + .18 * Math.max(0, 1 - (t - lastPop) / .25), o: 1 - clamp(flip * 2), rx: flip * 90 });
+  tf($('h-num2'), { o: clamp(flip * 2 - .6), rx: (1 - E.back(clamp(flip * 1.4 - .3))) * -90, s: 1 + .1 * Math.sin(Math.PI * P(t, hk(4) + .4, .5)) });
+  bHook(t, hk(4) + .2, hk(5) - .2);
+  // pink pop bubble at Timor-Leste's projected position
+  const p = MAP.project(G.tl[0], G.tl[1]), pl = life(t, hk(4) + .1, hk(5) + 1.6, { from: .2, dy: 30, el: true, d: .8 });
+  const pe = $('h-pop'); tf(pe, { ...pl, x: p.x - pe.offsetWidth * .78, y: p.y - pe.offsetHeight - 70 + pl.y + bob(t, 1, 6), r: -3 });
+  tf($('h-name'), life(t, hk(5), ST + .3, { from: .4, dy: 80 }));
+  bName(t, hk(5) + .1, ST);
+  chips.forEach((c, i) => tf(c, life(t, hk(6 + i) + (i ? 0 : .1), ST + .3, { from: .3, dy: 40, el: true, d: .7 })));
+  tf($('h-exam'), { ...life(t, hk(9), ST + .3, { from: .2, dy: 30, el: true, d: .8 }), r: Math.sin(t * 3) * 3 });
+}
+LIGHT_AT.forEach((a, i) => sfx('pop', a, .35 + i * .02));
+sfx('sparkle', .05, .6); sfx('whoosh', hk(2) - .1, .5); sfx('whoosh', hk(3), .4);
+sfx('riser', hk(4) - .8, .5); sfx('success', hk(4) + .05, .55); sfx('sparkle', hk(4) + .3, .8); sfx('pop', hk(4) + .15, .8);
+sfx('whoosh', hk(5) - .1, .5); sfx('pop', hk(5) + .1, .7); sfx('sparkle', hk(5) + .2, .6);
+[6, 7, 8].forEach(i => sfx('pop', hk(i) + .1, .55)); sfx('stamp', hk(9) + .15, .5);
+
+// ---------------- SCENE 02 STORY ----------------
+const CAPS = [[0, '📍 ติมอร์-เลสเต อยู่ตรงไหน?'], [1, 'อยู่ใกล้ประเทศ<span style="color:#1F7FE6">อินโดนีเซีย</span>'], [2, 'มุ่งหน้าสู่<span style="color:#1F7FE6">เกาะติมอร์</span>'],
+  [4, 'เกาะติมอร์ แบ่งเป็น 2 ฝั่ง'], [7, 'เมืองหลวง: <span style="color:#FF5FA2">ดิลี</span> (ชายฝั่งทางเหนือ)'], [8, 'ติมอร์-เลสเต = <span style="color:#FF5FA2">ฝั่งตะวันออก</span>ของเกาะ']];
+const capEls = CAPS.map(([i, s]) => { const e = h(`<div class="ctr c" style="top:262px"><div class="bpill white" style="font-size:42px;padding:14px 36px">${s}</div></div>`); $('st-caps').appendChild(e); return e; });
+function drawStory(t) {
+  CAPS.forEach(([i], k) => tf(capEls[k], life(t, sk(i) + (k ? 0 : .05), k < CAPS.length - 1 ? sk(CAPS[k + 1][0]) - .1 : K + .3, { from: .5, dy: 30, d: .45, out: .25 })));
+  tf($('st-compass'), { ...life(t, sk(4) + .3, K + .2, { from: .3, dy: 20 }), r: Math.sin(t * 1.5) * 6 });
+  tf($('st-dir'), life(t, sk(6) + .2, K + .3, { from: .4, dy: 60 }));
+}
+sfx('whoosh', sk(1) - .05, .6); sfx('whoosh', sk(2) - .05, .6); sfx('whoosh', sk(4) - .05, .6); sfx('whoosh', sk(7) - .05, .5); sfx('whoosh', sk(8) - .05, .4);
+[0, 1, 2, 4, 7, 8].forEach(i => sfx('pop', sk(i) + .1, .45));
+sfx('pop', sk(5) + .05, .6); sfx('pop', sk(6) + .05, .7); sfx('sparkle', sk(6) + .15, .6); sfx('drop', sk(7) + .55, .7); sfx('pop', sk(7) + .7, .6); sfx('pop', sk(8) + .45, .5);
+
+// ---------------- SCENE 03 KNOWLEDGE ----------------
+const PIN_IC = `<svg width="50" height="50" viewBox="0 0 24 24"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12z" fill="#fff"/><circle cx="12" cy="10" r="2.8" fill="#1F7FE6"/></svg>`;
+const FACTS = [[FLAG(26), 'ประเทศ', 'ติมอร์-เลสเต'], ['11', 'สถานะ', 'สมาชิกอาเซียนลำดับที่ <em>11</em>'], [PIN_IC, 'เมืองหลวง', 'ดิลี'], [ICON.cal(52, '#fff'), 'เข้าเป็นสมาชิกอย่างเป็นทางการ', 'ปี <em>2568</em>']];
+const factEls = FACTS.map(([ic, lb, vl], i) => { const e = h(`<div class="fact c" style="top:${900 + i * 152}px"><div class="ic">${ic}</div><div><div class="lb">${lb}</div><div class="vl">${vl}</div></div>${i === 3 ? '<div class="tagk">ออกสอบบ่อย!</div>' : ''}</div>`); $('k-facts').appendChild(e); return e; });
+const kBursts = FACTS.map((_, i) => ATLAS.burst($('s3'), 116, 966 + i * 152, { n: 6, r: 120 }));
+function drawKnow(t) {
+  tf($('k-hdr'), life(t, kk(0) + .05, X + .3, { from: .4, dy: 30 }));
+  factEls.forEach((e, i) => {
+    const l = life(t, kk(i + 1), X + .3, { from: .5, dy: 0, d: .55 }), x = (1 - E.out(P(t, kk(i + 1), .55))) * (i % 2 ? 380 : -380);
+    const hl = i === 3 ? clamp((t - kk(5)) * 3) : 0, pul = (t > kk(6) ? .03 * Math.sin(Math.PI * clamp((t - kk(6) - i * .12) / .45)) : 0);
+    tf(e, { ...l, x, s: l.s * (1 + .03 * hl * Math.sin(t * 4) + pul) });
+    e.style.boxShadow = hl ? `0 14px 30px rgba(255,95,162,.3),0 0 0 5px #fff,0 0 0 ${10 + 3 * Math.sin(t * 4)}px rgba(255,95,162,.7)` : '';
+    kBursts[i](t, kk(i + 1) + .15, kk(i + 1) + 2);
+  });
+  tf(e3tag, { ...life(t, kk(5) + .1, X + .3, { from: .2, el: true, d: .8, dy: 0 }), r: -4 });
+  tf($('k-sum'), life(t, kk(7), X + .3, { from: .4, dy: 50 }));
+}
+const e3tag = factEls[3].querySelector('.tagk');
+sfx('pop', kk(0) + .1, .5); [1, 2, 3, 4].forEach(i => { sfx('whoosh', kk(i) - .05, .35); sfx('pop', kk(i) + .1, .7); });
+sfx('stamp', kk(5) + .15, .5); sfx('sparkle', kk(5) + .2, .5); sfx('sparkle', kk(6) + .05, .5); sfx('pop', kk(7) + .1, .6);
+
+// ---------------- SCENE 04 EXPLANATION ----------------
+$('x-stamp').innerHTML = ICON.check('#fff', 64);
+const LINE_LEN = 860;
+function drawExpl(t) {
+  tf($('x-hdr'), { ...life(t, xk(0) + .05, Q, { from: .3, dy: 30, el: true, d: .8 }), r: Math.sin(t * 2.5) * 1.5 });
+  const g = E.inOut(P(t, xk(1) - .2, 1.6));
+  $('x-path').setAttribute('d', `M110 50 H${110 + LINE_LEN * g}`);
+  $('x-head').style.opacity = g > .97 ? 1 : 0;
+  $('x-line').style.opacity = clamp((t - xk(1) + .2) * 5);
+  tf($('x-n1'), life(t, xk(1), Q, { from: 0, dy: 0, el: true, d: .7 }));
+  tf($('x-y1'), life(t, xk(1) + .1, Q, { from: .3, dy: 60 }));
+  tf($('x-c1'), life(t, xk(1) + .5, Q, { from: .5, dy: 60 }));
+  tf($('x-c1a'), life(t, xk(1) + 1.4, Q, { from: .3, dy: 20, el: true, d: .7 }));
+  tf($('x-c1b'), life(t, xk(1) + 3.6, Q, { from: .3, dy: 20, el: true, d: .7 }));
+  tf($('x-c1c'), life(t, xk(2), Q, { from: .3, dy: 20 }));
+  tf($('x-n2'), life(t, xk(3), Q, { from: 0, dy: 0, el: true, d: .7 }));
+  tf($('x-y2'), { ...life(t, xk(3) + .1, Q, { from: .3, dy: 60 }), s: life(t, xk(3) + .1, Q, { from: .3 }).s * (1 + .04 * Math.sin(t * 4) * (t > xk(4) ? 1 : 0)) });
+  tf($('x-c2'), life(t, xk(3) + .45, Q, { from: .5, dy: 60 }));
+  tf($('x-stamp'), { ...life(t, xk(4), Q, { from: 2.2, dy: 0, d: .45 }), r: -12 });
+  tf($('x-c2b'), life(t, xk(5), Q, { from: .3, dy: 20, el: true, d: .7 }));
+  tf($('x-rule'), life(t, xk(6), Q, { from: .5, dy: 60 }));
+  // 2565 card cools off once 2568 is confirmed
+  $('x-c1').style.filter = t > xk(4) ? `saturate(${1 - .5 * clamp((t - xk(4)) / .5)})` : '';
+}
+sfx('pop', xk(0) + .1, .6); sfx('riser', xk(1) - .3, .45); sfx('whoosh', xk(1) - .1, .5); sfx('pop', xk(1) + .15, .6);
+sfx('pop', xk(1) + 1.5, .5); sfx('pop', xk(1) + 3.7, .5); sfx('click', xk(2) + .05, .5);
+sfx('whoosh', xk(3) - .05, .5); sfx('pop', xk(3) + .15, .7); sfx('stamp', xk(4) + .2, .9); sfx('success', xk(4) + .25, .4);
+sfx('pop', xk(5) + .1, .6); sfx('pop', xk(6) + .1, .6);
+
+// ---------------- SCENES 05–07 QUIZ / COUNTDOWN / ANSWER ----------------
+const CH = [
+  ['ก', 'ติมอร์-เลสเต — สมาชิกที่ 11 —', 'เมืองหลวงดิลี — <span class="trap">เข้าร่วมปี 2565</span>'],
+  ['ข', 'ติมอร์-เลสเต — <span class="trap">สมาชิกที่ 10</span> —', 'เมืองหลวงดิลี — เข้าร่วมปี 2568'],
+  ['ค', 'ติมอร์-เลสเต — สมาชิกที่ 11 —', 'เมืองหลวงดิลี — เข้าร่วมปี 2568'],
+  ['ง', 'ติมอร์-เลสเต — สมาชิกที่ 11 —', '<span class="trap">เมืองหลวงจาการ์ตา</span> — เข้าร่วมปี 2568'],
+];
+const cards = QUIZ.build($('q-opts'), CH, { top: 600, gap: 190 });
+const cd = NSP.buildCountdown($('q-cd'), 300);
+cd.el.querySelectorAll('circle')[1].setAttribute('stroke', '#D7ECFF');
+cd.el.querySelector('#cdg').innerHTML = '<stop offset="0" stop-color="#FF5FA2"/><stop offset="1" stop-color="#FF8FC0"/>';
+cd.dot.setAttribute('stroke', '#FF5FA2'); cd.num.style.color = '#1F7FE6';
+const OKS = ['ติมอร์-เลสเต', 'สมาชิกที่ 11', 'เมืองหลวงดิลี', 'ปี 2568'].map(s => { const e = h(`<div class="bpill c" style="font-size:36px;padding:10px 20px;justify-content:center;background:#fff;color:var(--okd);box-shadow:0 8px 18px rgba(31,175,107,.25),0 0 0 4px #5FE0A2">${ICON.check('#1FAF6B', 34)}${s}</div>`); $('a-ok').appendChild(e); return e; });
+const FIX = [['ก', 'ผิดที่ปี', '2565 = แค่<b>เห็นชอบในหลักการ</b> / <b>ผู้สังเกตการณ์</b>'], ['ข', 'ผิดที่ลำดับสมาชิก', 'ต้องเป็น<b>สมาชิกที่ 11</b> ไม่ใช่ที่ 10'], ['ง', 'ผิดที่เมืองหลวง', '<b>จาการ์ตา</b> = เมืองหลวงของ<b>อินโดนีเซีย</b>']];
+const fixEls = FIX.map(([b, t1, t2]) => { const e = h(`<div class="bcard c" style="left:50px;top:1380px;width:980px;height:250px;box-shadow:0 20px 44px rgba(15,60,140,.25),0 0 0 6px #fff,0 0 0 12px rgba(232,69,122,.55)">
+  <div style="position:absolute;left:30px;top:28px;display:flex;align-items:center;gap:18px"><div style="width:80px;height:80px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FF9CC0,#E8457A 72%);color:#fff;display:grid;place-items:center;font-weight:800;font-size:42px;box-shadow:0 0 0 6px #FFE0EC">${b}</div>
+  <div style="font-weight:800;font-size:52px;color:#D23668">ข้อ ${b}. ${t1}</div></div>
+  <div style="position:absolute;left:30px;right:30px;top:134px;text-align:center;font-weight:600;font-size:40px;line-height:1.35;color:var(--ink)">${t2.replace(/<b>/g, '<b style="font-weight:800;color:#1F7FE6">')}</div></div>`); $('a-fix').appendChild(e); return e; });
+const qConf = NSP.buildConfetti($('a-conf'), 70, 540, 1000);
+const QA = B.quiz, AN = B.ans, OPT = QA.opt.map(x => x), READ_END = [13.94, 21.32, 28.82, 36.41];
+const WRONG = { 0: AN.wrong[0], 1: AN.wrong[1], 3: AN.wrong[2] }, WTXT = { 0: 'ผิดที่ปี', 1: 'ผิดที่ลำดับ', 3: 'ผิดที่เมืองหลวง' };
+function drawQuiz(t) {
+  const u = t - Q, ua = t - (A + AN.reveal);
+  tf($('q-hdr'), life(t, Q + .15, A + AN.banner, { from: .4, dy: 30 }));
+  tf($('q-hdr2'), life(t, A + AN.banner, LOCK - .2, { from: .3, dy: 30, el: true, d: .8 }));
+  tf($('q-panel'), life(t, Q + QA.q - .15, LOCK - .2, { from: .6, dy: 60 }));
+  QUIZ.draw(cards, u, OPT, READ_END, ua, 2, WRONG, WTXT, LOCK - .2 - Q);
+  tf($('q-think'), life(t, Q + QA.close, CD + .05, { from: .4, dy: 30, out: .2 }));
+  NSP.drawCountdown(cd, t - CD, 5);
+  if (t > CD + 5.1) tf(cd.el, { o: 0 });
+  tf($('a-reveal'), life(t, A + AN.reveal, A + AN.wrong[0] - .1, { from: .3, dy: 40, el: true, d: .8 }));
+  OKS.forEach((e, i) => tf(e, life(t, A + AN.ok[i], A + AN.wrong[0] - .1, { from: .3, dy: 20, el: true, d: .7 })));
+  fixEls.forEach((e, i) => tf(e, life(t, A + AN.wrong[i] + .05, i < 2 ? A + AN.wrong[i + 1] - .05 : LOCK - .2, { from: .6, dy: 50, d: .45, out: .25 })));
+  NSP.drawConfetti(qConf, t, A + AN.reveal + .05, 2.6);
+}
+function drawLock(t) {
+  tf($('l-hdr'), { ...life(t, A + AN.lock2 - .6, PR + .2, { from: .3, dy: 30, el: true, d: .8 }), r: -3 });
+  tf($('l-card'), life(t, LOCK + .5, PR + .2, { from: .5, dy: 80 }));
+  const m = life(t, LOCK + 1.0, PR + .1, { from: .5, dy: 200 }); tf($('l-mas'), { ...m, r: Math.sin(t * 1.6) * 2 });
+}
+OPT.forEach(o => { sfx('whoosh', Q + o - .05, .35); sfx('pop', Q + o + .1, .6); });
+sfx('pop', Q + .2, .5); sfx('whoosh', Q + QA.q - .2, .4); sfx('pop', Q + QA.q, .5); sfx('click', Q + QA.close + .05, .5);
+for (let i = 0; i < 5; i++) sfx(i < 4 ? 'tick' : 'tick2', CD + i, 1);
+sfx('pop', A + AN.banner + .05, .6); sfx('success', A + AN.reveal, 1); sfx('ding', A + AN.reveal + .05, .7); sfx('sparkle', A + AN.reveal + .2, .9);
+AN.ok.forEach(o => sfx('pop', A + o + .05, .5));
+AN.wrong.forEach(o => { sfx('whoosh', A + o - .05, .35); sfx('click', A + o + .05, .7); });
+sfx('whoosh', LOCK - .1, .6); sfx('drop', LOCK + .4, .6); sfx('pop', LOCK + .55, .7); sfx('sparkle', LOCK + .7, .6); sfx('pop', A + AN.lock2 - .55, .6);
+
+// ---------------- SCENE 08 PROMOTION ----------------
+const BTN = [['กดไลก์', `<svg width="70" height="70" viewBox="0 0 24 24"><path d="M2 10h4v11H2zM8 21h9.2a2 2 0 0 0 2-1.6l1.6-7A2 2 0 0 0 18.8 10H14l.8-4a2 2 0 0 0-3.6-1.4L8 10z" fill="#fff"/></svg>`],
+  ['กดแชร์', `<svg width="70" height="70" viewBox="0 0 24 24"><path d="M14 4l7 7-7 7v-4c-5 0-8.5 1.6-11 5 1-5 4-10 11-11z" fill="#fff"/></svg>`],
+  ['กดติดตาม', `<svg width="70" height="70" viewBox="0 0 24 24"><path d="M12 3a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zM3.5 21c.8-4.4 4.2-7 8.5-7s7.7 2.6 8.5 7z" fill="#fff"/><circle cx="19" cy="6" r="4.2" fill="#FF5FA2" stroke="#fff" stroke-width="1.5"/><path d="M19 4v4M17 6h4" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg>`]];
+const btnEls = BTN.map(([s, ic], i) => { const e = h(`<div class="c" style="display:flex;flex-direction:column;align-items:center;gap:14px"><div class="bt" style="width:170px;height:170px;border-radius:50%;display:grid;place-items:center;background:${i === 2 ? 'linear-gradient(160deg,#FF8FC0,#FF5FA2)' : 'linear-gradient(160deg,#7FD3FF,#1F7FE6)'};box-shadow:0 14px 28px rgba(15,60,140,.3),0 0 0 8px #fff">${ic}</div><div class="bpill white" style="font-size:38px;padding:8px 26px">${s}</div></div>`); $('p-btns').appendChild(e); return e; });
+const pConf = NSP.buildConfetti($('p-conf'), 60, 540, 900);
+const pBurst = ATLAS.burst($('s8'), 540, 470, { n: 10, r: 300 });
+const PRESS = [pk(11) + .5, pk(11) + 1.0, pk(11) + 1.5];
+function drawPromo(t) {
+  const pEnd = pk(6) - .15, late = pk(11) - .1;
+  const lg = t < pEnd ? life(t, pk(0), pEnd, { from: .2, dy: 200, el: true, d: 1.0 }) : life(t, late, 1e9, { from: .3, dy: 100, el: true, d: 1.0 });
+  tf($('p-logo'), { ...lg, y: lg.y + bob(t, 0, 8) });
+  pBurst(t, pk(0) + .2, pEnd);
+  tf($('p-word'), t < pEnd ? life(t, pk(0) + .3, pEnd, { from: .5, dy: 40 }) : life(t, late + .2, 1e9, { from: .5, dy: 40 }));
+  tf($('p-l1'), life(t, pk(1) - .3, pEnd, { from: .4, dy: 40 }));
+  tf($('p-l2'), life(t, pk(2), pEnd, { from: .4, dy: 60 }));
+  const n = Math.round(10000 * E.out(P(t, pk(2) + .15, 1.3)) / 100) * 100;
+  $('p-num').innerHTML = n.toLocaleString('en-US') + '<span style="color:#FF5FA2">+</span>';
+  tf($('p-l3'), life(t, pk(4), pEnd, { from: .3, dy: 40, el: true, d: .8 }));
+  tf($('p-poster'), { ...life(t, pk(6), late - .1, { from: .5, dy: 120, d: .7 }), r: Math.sin(t * 1.1) * 1.2 });
+  tf($('p-link'), { ...life(t, pk(8), late - .1, { from: .4, dy: 40, el: true, d: .8 }), s: life(t, pk(8), late - .1, { from: .4 }).s * (1 + .03 * Math.sin(t * 6)) });
+  btnEls.forEach((b, i) => { const l = life(t, pk(11) + i * .12, 1e9, { from: .3, dy: 80, el: true, d: .8 }); const pr = NSP.pressDepth(t, [PRESS[i]]); tf(b, { ...l, y: l.y + bob(t, i, 5) }); b.querySelector('.bt').style.transform = `scale(${1 - .12 * pr + .06 * Math.sin(Math.PI * clamp((t - PRESS[i] - .2) / .4))})`; });
+  tf($('p-tag'), life(t, pk(12), 1e9, { from: .4, dy: 50 }));
+  NSP.drawConfetti(pConf, t, pk(12) + .1, 2.8);
+}
+sfx('whoosh', PR + .05, .5); sfx('pop', pk(0) + .3, .7); sfx('sparkle', pk(0) + .5, .7); sfx('pop', pk(1) - .2, .6);
+sfx('pop', pk(2) + .1, .7); for (let i = 0; i < 6; i++) sfx('coin', pk(2) + .2 + i * .18, .35);
+sfx('pop', pk(4) + .1, .7); sfx('whoosh', pk(6) - .05, .5); sfx('pop', pk(6) + .15, .6); sfx('pop', pk(8) + .1, .7);
+sfx('whoosh', pk(11) - .1, .5); PRESS.forEach(p => { sfx('click', p, .8); sfx('pop', p + .12, .6); }); sfx('success', pk(12) + .05, .6); sfx('sparkle', pk(12) + .2, .8);
+mark('endcard', pk(12));
+
+// ---------------- master ----------------
+NSP.start({
+  ep: 'EP.72 • สังคมศึกษา',
+  brand: { showAt: -.7, hideAt: PR },
+  wipes: [Q, PR],
+  scenes: [
+    { el: $('maplayer'), a: 0, b: END + 1, draw: drawMap },
+    { el: $('s1'), a: 0, b: ST + .5, draw: drawHook },
+    { el: $('s2'), a: ST, b: K + .6, draw: drawStory },
+    { el: $('s3'), a: K, b: X + .6, draw: drawKnow },
+    { el: $('s4'), a: X, b: Q + .1, draw: drawExpl },
+    { el: $('s5'), a: Q - .05, b: LOCK + .4, draw: drawQuiz },
+    { el: $('s7'), a: LOCK, b: PR + .6, draw: drawLock },
+    { el: $('s8'), a: PR - .05, b: END + 1, draw: drawPromo },
+  ],
+});
+window.ready = window.ready.then(() => { LABELS.measure(); window.renderAt(0); return true; });
+</script>
+</body>
+</html>
